@@ -214,6 +214,10 @@ A side-by-side overview of the most popular tools to help you choose:
 
 > This table covers the most-searched tools. See the full list above for 100+ options.
 
+## VeritasGraph
+
+- [VeritasGraph](https://github.com/bibinprathap/VeritasGraph) - Governed, on-prem GraphRAG and knowledge-graph framework with ontology-guided extraction, source provenance, citation-aware governed answers, abstention, answer receipts, MCP tools, and read-only structured-data access. MIT licensed; install the MCP server with `uvx veritasgraph-mcp`. [Documentation](https://bibinprathap.github.io/VeritasGraph/).
+
 ## Contributing
 
 Contributions are very welcome! Please, read the [contribution guidelines](contributing.md) first.
