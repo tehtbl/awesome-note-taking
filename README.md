@@ -119,6 +119,7 @@
 
 ### Tauri
 
+- 📖 [Arf](https://github.com/tunabirgun/arf) - A quiet place for linked thoughts: a local-first Markdown notebook for research with wikilinks, backlinks, a knowledge graph, a PDF and EPUB reader for quoting sources, and optional on-device link suggestions. `MIT` `Tauri/Rust+Svelte`
 - 📖🍎 [Char](https://github.com/fastrepl/char) - Open-source AI notepad for meetings with flexible AI stack and on-device storage. `GPL-3.0` `Tauri/Rust+TypeScript`
 - 📖 [Inkwell](https://github.com/4worlds4w-svg/inkwell) - Portable Markdown editor with split view, live preview, themes, templates, focus mode, and diff viewer. `Source-available` `Tauri/Rust`
 - 📖 [Stik](https://github.com/0xMassi/stik_app) - Instant thought capture for macOS. Global hotkey summons a post-it note, type and close. Notes stored as plain markdown files. `MIT` `Tauri/TypeScript+Rust`
