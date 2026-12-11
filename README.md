@@ -62,6 +62,7 @@
 - 📕 [Revu](https://github.com/JuliusBrussee/revu-swift) - Local-first spaced repetition note-taking app for macOS with FSRS scheduling, Anki import, and study guides. `GPL-3.0` `Swift/SwiftUI`
 - 🤖🔁⚠️ [Tomboy](https://wiki.gnome.org/Apps/Tomboy) - GNOME desktop note-taking application for Linux, Windows, and macOS. Original project abandoned; see [tomboy-ng](https://github.com/tomboy-notes/tomboy-ng) for the active successor. `LGPL-2.1` `C#/Mono`
 - 📕 [treesheets](https://github.com/aardappel/treesheets) - Free form data organizer using hierarchical spreadsheet. `Zlib` `C++`
+- 📕🤖🔁🔒 [Vynote](https://github.com/santiagofr1/Vynote) - Handwritten notes for Android tablets with a stylus, with Linux and Windows apps, PDF annotation and optional end-to-end encrypted sync through your own Google Drive. `GPL-3.0` `Flutter/Dart`
 - 📖 [Zim Desktop Wiki](https://zim-wiki.org/) - Open source multi-platform desktop GUI to manage a collection of local wiki pages. `GPL-2.0` `Python/GTK`
 
 <p align="right"><a href="#contents">back to top</a></p>
