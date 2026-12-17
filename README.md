@@ -75,6 +75,7 @@
 - 📖 [zk](https://github.com/mickael-menu/zk) - A command-line tool helping you to maintain a plain text Zettelkasten or personal wiki. `GPL-3.0` `Go`
 
 <p align="right"><a href="#contents">back to top</a></p>
+- 📖 [CleanTranscript Toolkit](https://github.com/zhaolinnan12/youtube-transcript-toolkit) - Convert YouTube VTT/SRT captions into timestamp-free plain text or Obsidian-ready YAML Markdown notes (`npx cleantranscript-cli`, companion web tool at [cleantranscript.com](https://cleantranscript.com/youtube-to-markdown)). `MIT` `CLI/JavaScript/Python`
 
 ### TUI
 
