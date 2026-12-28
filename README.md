@@ -264,6 +264,7 @@
 - 📕🍎🤖🔁 [oosync](https://oosync.com/) - AI study notebook that builds notes from your lecture PDFs and slides, with handwriting, read-aloud, flashcards, and translation into your own language.
 - 📕🔒🔁 [Outsmart Notes](https://outsmartnotes.com) - Fast, private online notepad. Free for 5 notes, with a 60-minute no-signup trial; Pro adds a vault, wiki links, reminders, and sync.
 - 📖 [PageToMD](https://microsoftedge.microsoft.com/addons/detail/oeffejidgackdoldkcnkekgbmcpmbmdd) - Microsoft Edge extension that converts the current web page, including WeChat articles, into clean Markdown locally; free tier covers 3 conversions a day, Pro removes the limit.
+- 📕🍎🤖🔁 [Panawe](https://panawe.com/) - AI meeting notes without a bot joining the call, voice dictation into any app, and transcription of audio and video files. Available on Mac, Windows, web, iOS, and Android.
 - 📖🔁 [Paperloom](https://apps.apple.com/us/app/paperloom/id6777606993?mt=12) - Private Markdown notes and writing app for Mac with Scratch capture, optional iCloud sync, on-device autocomplete, and local CLI/MCP tools.
 - 📕🍎🤖🔁 [Plainer](https://plainer.app/) - Workspace for notes, documents, and files with Markdown import and export, on the web, iPhone, iPad, and Android.
 - ⚠️ [Polar](https://getpolarized.io/) - An integrated reading environment to build your knowledge base. Website unreachable; appears abandoned.
