@@ -250,6 +250,7 @@
 - 📕🍎 [PrivatePad](https://lakesnowtech.com/privatepad/) - Secure local notes app with privacy-focused design for Mac and iOS.
 - 📕🔁 [RecallTree](https://recalltree.com/) - Web-based notebook that turns an editable outline into a visual knowledge tree, with notes-grounded review and optional AI-assisted creation.
 - 📕🍎🔒🔁 [Reflect](https://reflect.app/) - Fast, AI-powered note-taking app with end-to-end encryption. Available on Mac, Windows, web, and iOS.
+- 📕🍎🔁 [Remindly](https://www.remindly.com/) - Light, fast notes with reminders for Mac, iPhone, iPad, and the web. Quick capture from any app, Evernote import, Markdown export, and Claude/ChatGPT access over MCP.
 - 📕🔁 [Renota](https://www.werenota.com) - Chrome extension that answers questions about selected text with numbered citations and saves the answers to a searchable knowledge base, exportable as Markdown, HTML, or PDF.
 - 📕 [RoadMax](https://roadmax.dskforge.com/) - Desktop whiteboard for linking notes to source documents and annotating PDFs locally on Windows and macOS.
 - 📖🔁 [Roam](https://roamresearch.com/) - A note-taking tool for networked thought.
