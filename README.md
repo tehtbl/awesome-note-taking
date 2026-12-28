@@ -115,6 +115,7 @@
 - 📕 [ChatCrystal](https://github.com/ZengLiangYi/ChatCrystal) - Local-first AI PKM for coding conversations that imports Claude Code, Cursor, Codex CLI, Trae, and GitHub Copilot chats into notes, with semantic search, tag graphs, Markdown export, and MCP memory. `Apache-2.0` `Electron/TypeScript`
 - 📖 [Linked](https://github.com/lostdesign/linked) - Forget less by daily journaling, completely offline, secure, and free. Supports macOS, Windows, and Linux. `GPL-3.0` `Electron/TypeScript`
 - 📖🍎🤖🔁 [Logseq](https://github.com/logseq/logseq) - Local-first, non-linear, outliner notebook for organizing and sharing your personal knowledge base. `AGPL-3.0` `Electron/ClojureScript`
+- 📕🔁 [Nesso](https://nesso.how/) - Local-first desktop app for connecting ideas and building understanding through a personal knowledge graph. `MIT` `Electron/TypeScript`
 - 📕🍎🤖🔒🔁 [Nod](https://hellonod.app/) - Local-first AI meeting notetaker with on-device transcription, encrypted per-meeting files, and end-to-end encrypted sync. `Apache-2.0` `Electron/TypeScript`
 - ⚠️ [Notable](https://notable.app/) - Simple note-taking app based on VS Code Editor. No longer open source as of v1.6. `Proprietary` `Electron/TypeScript`
 - 📖🔁 [PinSlip](https://github.com/homerious/pinslip) - Local-first sticky note desktop app with Markdown support, Git sync, and a built-in MCP server. `MIT` `Electron/TypeScript+Go`
