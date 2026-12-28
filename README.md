@@ -229,6 +229,7 @@
 - 📕🍎🤖🔒🔁 [Inkdrop](https://www.inkdrop.info) - An app for organizing Markdown notes with E2EE sync. Available on macOS, Windows, Linux, iOS, and Android.
 - 📖 [Inkstone](https://inkstone.md) - WYSIWYG Markdown editor for macOS that works directly on plain .md files in any folder, including those written by coding agents.
 - 📕🔁 [JournalCalls](https://journalcalls.com) - Voice journal and note-taking over a phone call. Exports to Markdown and Notion.
+- 📕🍎🤖🔒🔁 [Kerno EPUB Reader](https://readkerno.com) - Ebook reader that runs in the browser and installs on desktop, iOS, and Android, for highlights and notes on EPUB and PDF books, with Markdown/Obsidian export and optional E2EE sync on the paid plan.
 - 📕 [Leftline](https://github.com/tomarai85/leftline) - macOS sticky-note app (formerly Flote): Option+Space opens a note, and one click organizes scribbles into a title, key points, and a checklist using on-device AI or Claude.
 - 📕🍎🤖 [LocArk](https://locark.com/) - Local-first personal workspace with free Markdown notes, password records, and Inbox on macOS, Windows, iPhone, iPad, and Android; new workspaces are locally encrypted, and kanban boards and mind maps require Pro.
 - 📕🤖🔁 [Mayinab](https://mayinab.com/) - Offline-first chat-style study and note-taking app backed by local SQLite, with FSRS-5 spaced repetition, image occlusion, knowledge graph, BYOK/local Ollama AI assistant, and optional cloud sync. Available on Web (PWA), Android, Windows, and Linux.
