@@ -161,6 +161,7 @@
 - 📖 [Phygital Memory](https://github.com/Phygital-Brain/Phygital-Memory) - Open-source notes app that becomes your second brain: plain Markdown files, optional encryption, no tracking, and your AI apps can search and read your notes. `AGPL-3.0` `Tauri/Python+Rust`
 - 📖 [rustmd](https://github.com/riverzhou/rustmd) - Local-first notes for Markdown, HTML, CSV, TXT, and JSON with full-page HTML rendering in a built-in WebView. `GPL-3.0-or-later` `Tauri/Rust`
 - 📖 [Sarala](https://github.com/solancer/sarala) - WYSIWYG Markdown editor that renders in place with no preview pane, on desktop and in the browser. `GPL-3.0` `Tauri/Rust+TypeScript`
+- 📖🍎🤖🔒🔁 [SoloMD](https://github.com/zhitongblog/solomd) - Local-first WYSIWYG Markdown editor and knowledge workspace with mind maps, whiteboards, E2EE sync across macOS, Windows, Linux, iOS, and Android, and MCP support. `MIT` `Tauri/Rust+TypeScript`
 - 📖 [Stik](https://github.com/0xMassi/stik_app) - Instant thought capture for macOS. Global hotkey summons a post-it note, type and close. Notes stored as plain markdown files. `MIT` `Tauri/TypeScript+Rust`
 - 📖🔒🔁 [Tisty](https://www.tisty.app/) - Local-first workspace for plain Markdown notes, documents, and tasks on Windows and macOS, with optional end-to-end encrypted sync over your own storage and a local MCP server. `AGPL-3.0` `Tauri/Rust+TypeScript`
 - 📕 [Treedome](https://codeberg.org/solver-orgz/treedome) - Open-source and local-first, encrypted note-taking application organized in tree-like structures. `AGPL-3.0` `Tauri/Rust`
