@@ -57,6 +57,7 @@
 - 📖 [Fluster](https://fluster-one.vercel.app) - All-in-one note-taking solution for modern students and academics, powered by Rust with integrated AI. `?` `Rust/TypeScript`
 - 📖🍎🤖🔁 [GitJournal](https://github.com/GitJournal/GitJournal) - Open source markdown notes editor with integrated Git syncing. Supports iOS, Android, Linux, and macOS. `AGPL-3.0` `Flutter/Dart`
 - 📖 [Knopo](https://github.com/alkalim/Knopo) - Native macOS outliner with block trees, page and block references, embeds, queries, backlinks, and plain Markdown storage. `AGPL-3.0` `Swift/SwiftUI`
+- 📕🔁 [Koru](https://github.com/koruworks/mono) - Local-first workspace for notes, docs, and files with terminal tabs, direct device sync, and a local MCP server. Imports Evernote, Notion, OneNote, Google Docs, and Markdown. `MPL-2.0` `Rust`
 - 📖 [Leo](https://leo-editor.github.io/) - PIM, IDE, and outliner that accelerates the work flow of programmers, authors, and web designers. `MIT` `Python`
 - 📖 [QOwnNotes](https://www.qownnotes.org/) - Open source plain-text file markdown note-taking application with Nextcloud / ownCloud integration. `GPL-2.0` `Qt/C++`
 - 📖 [Red Notebook](https://rednotebook.app/) - Open source desktop journal using plain-text files. `GPL-2.0` `Python/GTK`
