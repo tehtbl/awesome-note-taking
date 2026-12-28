@@ -239,6 +239,7 @@
 - 📕🔁 [Omphalis](https://omphalis.ai) - Workspace to finish dense articles, PDFs, podcasts, and video you saved; mark passages and keep notes on the source.
 - 📕🍎🤖🔁 [OneNote](https://www.onenote.com) - Microsoft OneNote is a program for free-form information gathering and multi-user collaboration.
 - 📕🍎🤖🔁 [oosync](https://oosync.com/) - AI study notebook that builds notes from your lecture PDFs and slides, with handwriting, read-aloud, flashcards, and translation into your own language.
+- 📕🔒🔁 [Outsmart Notes](https://outsmartnotes.com) - Fast, private online notepad. Free for 5 notes, with a 60-minute no-signup trial; Pro adds a vault, wiki links, reminders, and sync.
 - 📖🔁 [Paperloom](https://apps.apple.com/us/app/paperloom/id6777606993?mt=12) - Private Markdown notes and writing app for Mac with Scratch capture, optional iCloud sync, on-device autocomplete, and local CLI/MCP tools.
 - ⚠️ [Polar](https://getpolarized.io/) - An integrated reading environment to build your knowledge base. Website unreachable; appears abandoned.
 - 📕🍎 [PrivatePad](https://lakesnowtech.com/privatepad/) - Secure local notes app with privacy-focused design for Mac and iOS.
