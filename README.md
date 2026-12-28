@@ -173,6 +173,7 @@
 - 📖 [Outline](https://github.com/outline/outline) - Fast, collaborative team knowledge base. Self-hosted or cloud. `BSL-1.1` `Web/TypeScript`
 - 📖 [SilverBullet](https://github.com/silverbulletmd/silverbullet) - Free, open-source self-hosted PWA for markdown notes. `MIT` `TypeScript/Go`
 - 📕 [Solo](https://github.com/johnSamilin/solo) - Minimalistic private note-taking app with focus on typography. `MIT` `Web/TypeScript`
+- 📕🤖🔁 [Spunto](https://github.com/vitofico/spunto) - Self-hosted Markdown notes and checklists app with an offline Android app, labels, sharing, and optional AI search. `AGPL-3.0` `Python/React`
 - 📖 [tela](https://telawiki.com) - Self-hostable, markdown-native team wiki with a built-in MCP server so AI agents can read and write it, plus live collaboration and semantic search. `AGPL-3.0` `Go/React`
 - 📖 [TiddlyWiki](https://github.com/TiddlyWiki/TiddlyWiki5) - A self-contained JavaScript wiki for the browser, Node.js, AWS Lambda, and more. `BSD-3-Clause` `Web/JavaScript`
 - 📖🔁 [Write Wall](https://github.com/gcko/Write-Wall) - Free, open-source Chrome extension markdown scratchpad that syncs via your Chrome account with no servers or accounts. `CC-BY-SA-4.0` `Browser Extension/TypeScript`
