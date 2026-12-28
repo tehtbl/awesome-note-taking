@@ -210,6 +210,7 @@
 - 📖 [monthlet](https://monthlet.ai) - AI note-taking app for macOS and Windows that writes the whole note, layout included, and saves it as a plain HTML file in a local folder you choose. Free with your own AI API key.
 - 📕 [Musuw](https://musuw.com/) - AI knowledge workspace with cited answers, connected Wiki pages, and a knowledge graph. Web app with free and paid plans.
 - 📕🍎🤖🔁 [Notebook](https://www.zoho.com/notebook) - Mobile, web, and desktop app to take multiple forms of notes, from Zoho.
+- 📖 [NoteCafe](https://getapps.cafe/app/notecafe) - Notes app for macOS and Windows that keeps every note as a plain Markdown file in a folder you choose, with tables, math, and diagrams.
 - 📖 [NoteLoom](https://noteloom.cc) - Browser-based note editor that works on top of a local folder of plain Markdown files, with wiki links, backlinks, and a graph view; no install or account needed.
 - 📖🍎🔁 [NotePlan](https://noteplan.co) - Combines tasks, notes, and calendar all in one place. Available on Mac and iOS.
 - 📕🍎🤖🔁 [Notion](https://notion.so) - All-in-one workspace for notes, docs, wikis, projects, and collaboration.
