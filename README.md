@@ -205,6 +205,7 @@
 - 📕 [Can](https://can.zeeland.studio/) - Local-first infinite canvas for macOS and web combining notes, documents, mind maps, and flowcharts with zero login required.
 - 📕🍎🤖🔁 [Capacities](https://capacities.io/) - Object-based note-taking app for networked thinking. Available on macOS, Windows, Linux, web, iOS, and Android.
 - 📖 [Chat to Markdown](https://chattomarkdown.com) - Chrome extension that turns ChatGPT, Claude, and Gemini chats into Markdown notes in a local folder or Obsidian vault, and keeps them updated as the chat continues.
+- 📕🔁 [Codexum](https://codexum.ai/) - Team wiki and knowledge base with live co-editing, comments, version history, and search by meaning; spaces can be published as a docs site.
 - 📖🍎 [Coffee](https://coffeetext.app) - Native Markdown notes app for Mac, Windows, iPhone, and iPad that keeps notes as plain .md files in a folder you choose, with sums, currencies, and time zones answered beside the line.
 - 📕🍎🤖🔁 [Craft](https://www.craft.do/) - Beautiful native document editor for Mac, iPad, iPhone, Android, and Windows with real-time collaboration.
 - 📕 [Creatos](https://creatos.io) - Desktop AI canvas for macOS and Windows that puts PDFs, notes, and web pages on one board, so you can ask GPT, Claude, Gemini, or local Ollama models about them side by side.
@@ -228,7 +229,7 @@
 - 📕🤖🔁 [Mayinab](https://mayinab.com/) - Offline-first chat-style study and note-taking app backed by local SQLite, with FSRS-5 spaced repetition, image occlusion, knowledge graph, BYOK/local Ollama AI assistant, and optional cloud sync. Available on Web (PWA), Android, Windows, and Linux.
 - 📖🍎🔁 [MDDock](https://mddock.com) - Local-first Markdown editor and AI knowledge base for macOS, Windows, iPhone, and iPad; opens any folder of .md files directly with optional cloud sync.
 - 📖 [MDLook](https://mdlook.com) ([GitHub](https://github.com/djosci/MDLook)) - Portable offline Markdown editor for Windows using WebView2, with live preview, dark mode, KaTeX math, and Mermaid diagrams.
-- 📕🍎🔁 [Mem](https://get.mem.ai/) - AI-powered self-organizing workspace for notes and knowledge. Available on web and iOS.
+- 📕🍎🔁⚠️ [Mem](https://get.mem.ai/) - AI-powered self-organizing workspace for notes and knowledge. Available on web and iOS. Read-only from December 18, 2026; shutting down on January 15, 2027.
 - 📕🍎 [Mental](https://getmental.app/) - Mood journal for iPhone with typed and speech-to-text notes, tags, and calendar views.
 - 📕🔁 [Mind Elixir](https://app.mind-elixir.com/) - Mind mapping app for Mac, Windows, and Linux that organizes ideas and knowledge into interactive maps, with outline mode, tags, optional S3 sync, and MCP support.
 - 📕 [Mindly AI](https://mindly-ai.com) - AI-powered second brain for macOS that auto-organizes notes, links, files, and voice with AI tags, summaries, and visual mind maps.
