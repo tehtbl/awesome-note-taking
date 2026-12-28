@@ -155,6 +155,7 @@
 - 📖 [rustmd](https://github.com/riverzhou/rustmd) - Local-first notes for Markdown, HTML, CSV, TXT, and JSON with full-page HTML rendering in a built-in WebView. `GPL-3.0-or-later` `Tauri/Rust`
 - 📖 [Sarala](https://github.com/solancer/sarala) - WYSIWYG Markdown editor that renders in place with no preview pane, on desktop and in the browser. `GPL-3.0` `Tauri/Rust+TypeScript`
 - 📖 [Stik](https://github.com/0xMassi/stik_app) - Instant thought capture for macOS. Global hotkey summons a post-it note, type and close. Notes stored as plain markdown files. `MIT` `Tauri/TypeScript+Rust`
+- 📖🔒🔁 [Tisty](https://www.tisty.app/) - Local-first workspace for plain Markdown notes, documents, and tasks on Windows and macOS, with optional end-to-end encrypted sync over your own storage and a local MCP server. `AGPL-3.0` `Tauri/Rust+TypeScript`
 - 📕 [Treedome](https://codeberg.org/solver-orgz/treedome) - Open-source and local-first, encrypted note-taking application organized in tree-like structures. `AGPL-3.0` `Tauri/Rust`
 
 <p align="right"><a href="#contents">back to top</a></p>
