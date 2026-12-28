@@ -203,6 +203,7 @@
 - 📖 [MDLook](https://mdlook.com) ([GitHub](https://github.com/djosci/MDLook)) - Portable offline Markdown editor for Windows using WebView2, with live preview, dark mode, KaTeX math, and Mermaid diagrams.
 - 📕🍎🔁 [Mem](https://get.mem.ai/) - AI-powered self-organizing workspace for notes and knowledge. Available on web and iOS.
 - 📕🍎 [Mental](https://getmental.app/) - Mood journal for iPhone with typed and speech-to-text notes, tags, and calendar views.
+- 📕🔁 [Mind Elixir](https://app.mind-elixir.com/) - Mind mapping app for Mac, Windows, and Linux that organizes ideas and knowledge into interactive maps, with outline mode, tags, optional S3 sync, and MCP support.
 - 📕 [Mindly AI](https://mindly-ai.com) - AI-powered second brain for macOS that auto-organizes notes, links, files, and voice with AI tags, summaries, and visual mind maps.
 - 📕🤖 [MindMap Chat](https://mindmapchat.app/) - Visual knowledge map where every node is its own AI chat context, with offline semantic search and local storage encrypted at rest. Available on Windows, macOS, Linux, and Android.
 - 📕🍎🔁 [MindMirror](https://mindmirror.app) - Note app for busy minds with AI search and smart organization. iOS available, Android coming soon.
