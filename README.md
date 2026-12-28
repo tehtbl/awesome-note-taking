@@ -187,6 +187,7 @@
 - 📖🍎🤖🔒🔁 [Notesnook](https://github.com/streetwriters/notesnook) - Fully open source and end-to-end encrypted note-taking app available on all platforms. `GPL-3.0` `Web/TypeScript`
 - 📖🍎🤖🔒🔁 [Open Keep](https://github.com/HotshotJacko1/Open-Keep) - Privacy-focused, open source notes app with Markdown support, encrypted cloud sync, and no ads or tracking. Available on Android, iOS, and web. `AGPL-3.0` `Web/TypeScript`
 - 📖 [Outline](https://github.com/outline/outline) - Fast, collaborative team knowledge base. Self-hosted or cloud. `BSL-1.1` `Web/TypeScript`
+- 📖 [Personal Markdown Library](https://github.com/Beig-Rules/Personal-Markdown-Library) - Local-first library for scattered Markdown folders with explainable Persian/English search, inbox classification, and duplicate/broken-link reports. `MIT` `Python/React`
 - 📖 [SilverBullet](https://github.com/silverbulletmd/silverbullet) - Free, open-source self-hosted PWA for markdown notes. `MIT` `TypeScript/Go`
 - 📕 [Solo](https://github.com/johnSamilin/solo) - Minimalistic private note-taking app with focus on typography. `MIT` `Web/TypeScript`
 - 📕🤖🔁 [Spunto](https://github.com/vitofico/spunto) - Self-hosted Markdown notes and checklists app with an offline Android app, labels, sharing, and optional AI search. `AGPL-3.0` `Python/React`
