@@ -162,6 +162,7 @@
 - 📖 [Dokuwiki](https://www.dokuwiki.org/dokuwiki) - A simple to use and highly versatile open source wiki software that doesn't require a database. `GPL-2.0` `Web/PHP`
 - 📕🍎🤖🔁 [EdgeEver](https://github.com/tianma-if/edgeever) - AI-native notes and knowledge base workspace with a classic three-pane layout, rich notes, multi-device sync, web clipper, MCP, and self-hosted deployment. `AGPL-3.0` `Web/TypeScript`
 - 📖 [Ephe](https://github.com/unvalley/ephe) - A Markdown paper for daily todo and thoughts. Privacy first, OSS, local-only. `MIT` `Web/TypeScript`
+- 📖 [Escriba](https://github.com/AlvaroGarrido10/escriba) - Chrome extension that records meetings and turns them into Markdown transcripts and minutes using your own AI key. `MIT` `Browser Extension/JavaScript`
 - 📖 [Flatnotes](https://github.com/dullage/flatnotes) - Self-hosted, database-less, plain-text markdown note-taking app. `MIT` `Python/Vue`
 - 📖 [Fossil](https://www2.fossil-scm.org/home/doc/trunk/www/index.wiki) - Source control software with built-in standalone wiki pages. `BSD-2-Clause` `C`
 - 📖 [HedgeDoc](https://github.com/hedgedoc/hedgedoc) - Real-time collaborative markdown notes. Community successor to CodiMD. `AGPL-3.0` `Web/TypeScript`
