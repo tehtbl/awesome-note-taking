@@ -57,6 +57,7 @@
 - 📕🍎🔁 [DailyVox](https://github.com/intrepidkarthi/dailyvox) - Free AI voice diary for iOS with on-device transcription, mood tracking, Digital Twin, and knowledge graph. 100% offline, optional iCloud sync. `MIT` `Swift/SwiftUI`
 - 📕🍎🔁 [Flowie](https://github.com/wesleyel/flowie) - Fast, keyboard-first outliner with backlinks, live mirrors, and native LaTeX math; notes stay local with optional iCloud or self-hosted sync. `GPL-3.0` `Rust/GPUI`
 - 📖 [Fluster](https://fluster-one.vercel.app) - All-in-one note-taking solution for modern students and academics, powered by Rust with integrated AI. `?` `Rust/TypeScript`
+- 📖 [Folio](https://github.com/iK4w4/Folio) - Portable offline Markdown notes app for Windows with plain files on disk and instant autosave. `MIT` `Rust`
 - 📖🍎🤖🔁 [GitJournal](https://github.com/GitJournal/GitJournal) - Open source markdown notes editor with integrated Git syncing. Supports iOS, Android, Linux, and macOS. `AGPL-3.0` `Flutter/Dart`
 - 📖 [Knopo](https://github.com/alkalim/Knopo) - Native macOS outliner with block trees, page and block references, embeds, queries, backlinks, and plain Markdown storage. `AGPL-3.0` `Swift/SwiftUI`
 - 📕🔁 [Koru](https://github.com/koruworks/mono) - Local-first workspace for notes, docs, and files with terminal tabs, direct device sync, and a local MCP server. Imports Evernote, Notion, OneNote, Google Docs, and Markdown. `MPL-2.0` `Rust`
