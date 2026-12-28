@@ -204,6 +204,7 @@
 - 📕🍎🤖🔁 [Evernote](https://www.evernote.com) - An app designed for note-taking, organizing, task management, and archiving of different formats.
 - 📕🍎🤖🔁 [Flexnote](https://myflexnote.com) - Local-first visual workspace with YouTube video timestamp notes, an infinite canvas, PDF annotation, AI assistance, and optional WebDAV, S3, or OneDrive sync.
 - 📕🍎🤖 [Fond](https://keepfond.com) - Voice journal you talk to: transcribes what you say, keeps the people, places, and days of your life, and answers questions grounded in your own entries.
+- 📕🍎🤖🔁 [Gistr](https://gistr.so) - AI notebook that turns videos, articles, PDFs, and podcasts into cited notes, flashcards, and quizzes. Chrome and Firefox extension, iOS and Android apps.
 - 📕🍎🤖🔁 [Google Keep](https://keep.google.com) - Google Keep is a note-taking service developed by Google. Available on the web and as a mobile app.
 - 📖 [HackMD](https://hackmd.io) - Helps developers write better documents and build active communities with open collaboration.
 - 📕🍎🤖🔒🔁 [Harbor](https://harbor.my) - Notes and document archive with OCR across scans, photos, and handwriting, plus searchable transcripts of recordings. Optional per-note end-to-end encryption, Evernote ENEX import, and an open-source CLI.
