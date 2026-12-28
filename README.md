@@ -145,6 +145,7 @@
 
 - 📖⚠️ [CodiMD](https://github.com/hackmdio/codimd) - The free software version of HackMD. See [HedgeDoc](https://hedgedoc.org/) for the active community fork. `AGPL-3.0` `Web/JavaScript`
 - 📖 [Docmost](https://github.com/docmost/docmost) - Open-source collaborative wiki and documentation software. Notion/Confluence alternative with real-time collaboration. `AGPL-3.0` `Web/TypeScript`
+- 📕 [DocsMint](https://github.com/HiAi-gg/docsmint) - Self-hosted document workspace with rich-text editing, hybrid search, and MCP access for AI agents. `Apache-2.0` `Web/TypeScript`
 - 📖 [Dokuwiki](https://www.dokuwiki.org/dokuwiki) - A simple to use and highly versatile open source wiki software that doesn't require a database. `GPL-2.0` `Web/PHP`
 - 📕🍎🤖🔁 [EdgeEver](https://github.com/tianma-if/edgeever) - AI-native notes and knowledge base workspace with a classic three-pane layout, rich notes, multi-device sync, web clipper, MCP, and self-hosted deployment. `AGPL-3.0` `Web/TypeScript`
 - 📖 [Ephe](https://github.com/unvalley/ephe) - A Markdown paper for daily todo and thoughts. Privacy first, OSS, local-only. `MIT` `Web/TypeScript`
