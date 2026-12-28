@@ -148,6 +148,7 @@
 - 📖 [oats](https://github.com/ariso-ai/oats) - Open-source local-first macOS meeting-notes app with live transcription, speaker labels, AI summaries, and a fully offline on-device mode. `MIT` `Tauri/Rust+Vue`
 - 📕🤖🔁 [OmniVault](https://github.com/webtools-dotcom/OmniVault) - Local-first vault for notes, links, and screenshots that syncs between Android and Windows over Wi-Fi, with no server or account. `MIT` `Tauri/Rust+TypeScript`
 - 📖 [Phygital Memory](https://github.com/Phygital-Brain/Phygital-Memory) - Open-source notes app that becomes your second brain: plain Markdown files, optional encryption, no tracking, and your AI apps can search and read your notes. `AGPL-3.0` `Tauri/Python+Rust`
+- 📖 [rustmd](https://github.com/riverzhou/rustmd) - Local-first notes for Markdown, HTML, CSV, TXT, and JSON with full-page HTML rendering in a built-in WebView. `GPL-3.0-or-later` `Tauri/Rust`
 - 📖 [Sarala](https://github.com/solancer/sarala) - WYSIWYG Markdown editor that renders in place with no preview pane, on desktop and in the browser. `GPL-3.0` `Tauri/Rust+TypeScript`
 - 📖 [Stik](https://github.com/0xMassi/stik_app) - Instant thought capture for macOS. Global hotkey summons a post-it note, type and close. Notes stored as plain markdown files. `MIT` `Tauri/TypeScript+Rust`
 - 📕 [Treedome](https://codeberg.org/solver-orgz/treedome) - Open-source and local-first, encrypted note-taking application organized in tree-like structures. `AGPL-3.0` `Tauri/Rust`
