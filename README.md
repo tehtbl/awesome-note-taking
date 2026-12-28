@@ -130,6 +130,7 @@
 - 📖 [Inkwell](https://github.com/4worlds4w-svg/inkwell) - Portable Markdown editor with split view, live preview, themes, templates, focus mode, and diff viewer. `Source-available` `Tauri/Rust`
 - 📖🔒🔁 [Kuku](https://kuku.mom) - Open-source local-first Markdown workspace for macOS with AI-assisted edits, backlinks, graph navigation, and encrypted sync. `MIT` `Tauri/Rust+TypeScript`
 - 📖 [Markup](https://github.com/oratis/Markup) - Reader-first native macOS Markdown editor that renders notes like a web page and edits on demand, with a plain .md vault, wikilinks, backlinks, graph view, and full-text search. `MIT` `Tauri/Rust+TypeScript`
+- 📖🤖🔁 [NoteGen](https://github.com/codexu/note-gen) - Open-source, local-first Markdown note-taking app that captures scattered information and organizes it into structured notes with AI. `GPL-3.0` `Tauri/Rust+TypeScript`
 - 📖🤖🔁 [Noteriv](https://github.com/thejacedev/Noteriv) - Markdown note-taking app with wiki-links, backlinks, graph view, kanban, plugins, themes, and Git/WebDAV sync. `MIT` `Tauri/Rust+TypeScript`
 - 📖 [oats](https://github.com/ariso-ai/oats) - Open-source local-first macOS meeting-notes app with live transcription, speaker labels, AI summaries, and a fully offline on-device mode. `MIT` `Tauri/Rust+Vue`
 - 📖 [Stik](https://github.com/0xMassi/stik_app) - Instant thought capture for macOS. Global hotkey summons a post-it note, type and close. Notes stored as plain markdown files. `MIT` `Tauri/TypeScript+Rust`
