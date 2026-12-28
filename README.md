@@ -221,6 +221,7 @@
 - 📕🔁 [Mind Elixir](https://app.mind-elixir.com/) - Mind mapping app for Mac, Windows, and Linux that organizes ideas and knowledge into interactive maps, with outline mode, tags, optional S3 sync, and MCP support.
 - 📕 [Mindly AI](https://mindly-ai.com) - AI-powered second brain for macOS that auto-organizes notes, links, files, and voice with AI tags, summaries, and visual mind maps.
 - 📕🤖 [MindMap Chat](https://mindmapchat.app/) - Visual knowledge map where every node is its own AI chat context, with offline semantic search and local storage encrypted at rest. Available on Windows, macOS, Linux, and Android.
+- 📕🔁 [mindmap.io](https://mindmap.io/) - Capture and develop ideas visually on a mindmap where any node can be an AI chat. Web app with cloud sync.
 - 📕🍎🔁 [MindMirror](https://mindmirror.app) - Note app for busy minds with AI search and smart organization. iOS available, Android coming soon.
 - 📕🔁 [MindWork](https://mindwork.it.com/) - A Cursor-like AI workspace for deep and focused personal knowledge management.
 - 📖 [Minibase](https://www.minibase.md) - Chrome and Firefox extension plus macOS menu bar app that saves any webpage as clean Markdown to a local vault, with a built-in MCP server exposing the vault to Claude.
