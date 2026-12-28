@@ -137,6 +137,7 @@
 
 - 📖 [Binderus](https://github.com/binderus/binderus) - Local-first note-taking app with Notion-style WYSIWYG editing for plain text and Markdown, optional encrypted vaults, plugins, and themes. `MIT` `Tauri/Rust+TypeScript`
 - 📖🍎 [Char](https://github.com/fastrepl/char) - Open-source AI notepad for meetings with flexible AI stack and on-device storage. `GPL-3.0` `Tauri/Rust+TypeScript`
+- 📕🍎🔒🔁 [Devot](https://devot.online) - Local-first Markdown notes for Mac, iPhone, and iPad backed by local SQLite with two-way Markdown folder mirror, E2E encrypted sync, and a scoped local MCP server. `FSL-1.1-MIT` `Tauri/Rust+TypeScript`
 - 📖 [Glyph](https://glyphformac.com/) - Offline-first macOS notes app built around local Markdown files, with search, tasks, and optional AI tools. Official builds are a one-time purchase after a 7-day trial. `AGPL-3.0` `Tauri/Rust+TypeScript`
 - 📖 [Glyph](https://github.com/hamidfzm/glyph) - Cross-platform Markdown viewer and editor with wikilinks, backlinks, multi-file workspaces, KaTeX math, Mermaid diagrams, and AI assistance. `MIT` `Tauri/Rust+TypeScript`
 - 📖 [Inkwell](https://github.com/4worlds4w-svg/inkwell) - Portable Markdown editor with split view, live preview, themes, templates, focus mode, and diff viewer. `Source-available` `Tauri/Rust`
