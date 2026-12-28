@@ -74,6 +74,7 @@
 - 📖 [Rivet Notes](https://github.com/rivetsoft/apps/tree/main/apps/rivet-notes) - Markdown notes in plain folders for Linux, with links between notes, properties, daily notes, and todos. `MIT OR Apache-2.0` `Rust/egui`
 - 📕 [Rnote](https://rnote.flxzt.net/) - Open source vector-based drawing app for sketching, handwritten notes, and annotating documents and pictures. `GPL-3.0` `Rust/GTK`
 - 📕🍎🤖🔒🔁 [Saber](https://saber.adil.hanney.org/) - The cross-platform open-source notes app built for handwriting. `GPL-3.0` `Flutter/Dart`
+- 📖🤖🔁 [Silica](https://github.com/lw-xiong/Silica) - Native Rust/GPUI alternative to Obsidian that opens existing Obsidian vaults unchanged, with no import or conversion. `MIT` `Rust/GPUI`
 - 🤖🔁⚠️ [Tomboy](https://wiki.gnome.org/Apps/Tomboy) - GNOME desktop note-taking application for Linux, Windows, and macOS. Original project abandoned; see [tomboy-ng](https://github.com/tomboy-notes/tomboy-ng) for the active successor. `LGPL-2.1` `C#/Mono`
 - 📕 [treesheets](https://github.com/aardappel/treesheets) - Free form data organizer using hierarchical spreadsheet. `Zlib` `C++`
 - 📕🤖🔒🔁 [Vynote](https://github.com/santiagofr1/Vynote) - Handwritten notes for Android tablets with a stylus, with Linux and Windows apps, PDF annotation, and optional end-to-end encrypted sync through your own Google Drive. `GPL-3.0` `Flutter/Dart`
