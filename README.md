@@ -8,11 +8,11 @@
   <img src="https://img.shields.io/github/stars/tehtbl/awesome-note-taking?style=social" alt="Stars">
   <img src="https://img.shields.io/github/last-commit/tehtbl/awesome-note-taking" alt="Last Commit">
   <img src="https://img.shields.io/github/contributors/tehtbl/awesome-note-taking" alt="Contributors">
-  <img src="https://img.shields.io/badge/projects-100%2B-blue" alt="Projects">
+  <img src="https://img.shields.io/badge/projects-200%2B-blue" alt="Projects">
   <br><br>
 </div>
 
-> **What is this?** A hand-picked directory of 100+ note-taking apps, PKM tools,
+> **What is this?** A hand-picked directory of 200+ note-taking apps, PKM tools,
 > and knowledge management software — from simple markdown editors to full
 > knowledge graphs. Whether you're a developer, student, writer, or researcher,
 > you'll find the right tool here.
@@ -212,6 +212,7 @@
 - 📖🍎🔁 [Abyss](https://abyss.md) - Native Mac Markdown editor that styles plain .md files in place, with wikilinks, JSON Canvas boards, iCloud Drive sync, and an iPhone and iPad app.
 - 📕 [Barside](https://www.barside.space/) - Local-first desktop app for Windows, macOS, and Linux with linked notes, a note map, tasks, a reading inbox, and an AI assistant that uses your own AI account.
 - 📖🍎 [Bear](https://bear.app/) - Beautiful, flexible writing app for notes and prose. Apple platforms only (Mac, iPhone, iPad). Sync via iCloud with Bear Pro.
+- 📕🔁 [CallBro](https://callbro.ai/) - AI note taker, focus on meetings and online lectures without bots. Available on Mac.
 - 📕 [Can](https://can.zeeland.studio/) - Local-first infinite canvas for macOS and web combining notes, documents, mind maps, and flowcharts with zero login required.
 - 📕🍎🤖🔁 [Capacities](https://capacities.io/) - Object-based note-taking app for networked thinking. Available on macOS, Windows, Linux, web, iOS, and Android.
 - 📖 [Chat to Markdown](https://chattomarkdown.com) - Chrome extension that turns ChatGPT, Claude, and Gemini chats into Markdown notes in a local folder or Obsidian vault, and keeps them updated as the chat continues.
@@ -297,7 +298,6 @@
 - 📖🍎🔁 [Ulysses](https://ulysses.app/) - Premium writing app for Mac, iPad, and iPhone with Markdown support. Apple platforms only.
 - 📕🍎🤖🔁 [Workflowy](https://workflowy.com) - Web-based organizational tool to create todo lists, notes, team projects, and more.
 - ⚠️ [Wridea](http://wridea.com) - Web service to organize and improve ideas and notes by sharing with friends. Website appears dead.
-- 📕🔁 [CallBro](https://callbro.ai/) - AI note taker, focus on meetings and online lectures without bots. Available on Mac. 
 - 📕 [ZoomMap](https://zoommap.app) - Layered knowledge map with nested cards, canvas links, and citations from imported sources.
 
 <p align="right"><a href="#contents">back to top</a></p>
@@ -324,7 +324,7 @@ A side-by-side overview of the most popular tools to help you choose:
 | [Google Keep](https://keep.google.com/) | Quick Notes | Cloud | yes | — | iOS/Android/Web | — | Free |
 | [OneNote](https://onenote.com/) | Notes | Cloud | yes | — | Win/Mac/iOS/Android/Web | limited | Free |
 
-> This table covers the most-searched tools. See the full list above for 100+ options.
+> This table covers the most-searched tools. See the full list above for 200+ options.
 
 ## Contributing
 
