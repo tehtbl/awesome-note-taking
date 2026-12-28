@@ -190,6 +190,7 @@
 - 📕🍎🤖🔁 [Google Keep](https://keep.google.com) - Google Keep is a note-taking service developed by Google. Available on the web and as a mobile app.
 - 📖 [HackMD](https://hackmd.io) - Helps developers write better documents and build active communities with open collaboration.
 - 📕🍎🤖🔒🔁 [Harbor](https://harbor.my) - Notes and document archive with OCR across scans, photos, and handwriting, plus searchable transcripts of recordings. Optional per-note end-to-end encryption, Evernote ENEX import, and an open-source CLI.
+- 📕🍎🔁 [Helicon](https://helicon.pages.dev/) - PDF and EPUB reader for iPhone and iPad with margin notes you type or draw in, spaced review of your notes, Markdown export, and iCloud sync.
 - 📕🍎🤖🔁 [Heptabase](https://heptabase.com/) - Visual note-taking tool for learning complex topics, with whiteboard-based card organization.
 - 📕🍎🤖🔒🔁 [Inkdrop](https://www.inkdrop.info) - An app for organizing Markdown notes with E2EE sync. Available on macOS, Windows, Linux, iOS, and Android.
 - 📖 [Inkstone](https://inkstone.md) - WYSIWYG Markdown editor for macOS that works directly on plain .md files in any folder, including those written by coding agents.
