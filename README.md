@@ -134,6 +134,7 @@
 - 📖 [Glyph](https://glyphformac.com/) - Offline-first macOS notes app built around local Markdown files, with search, tasks, and optional AI tools. Official builds are a one-time purchase after a 7-day trial. `AGPL-3.0` `Tauri/Rust+TypeScript`
 - 📖 [Glyph](https://github.com/hamidfzm/glyph) - Cross-platform Markdown viewer and editor with wikilinks, backlinks, multi-file workspaces, KaTeX math, Mermaid diagrams, and AI assistance. `MIT` `Tauri/Rust+TypeScript`
 - 📖 [Inkwell](https://github.com/4worlds4w-svg/inkwell) - Portable Markdown editor with split view, live preview, themes, templates, focus mode, and diff viewer. `Source-available` `Tauri/Rust`
+- 📕 [Knovum](https://github.com/madebyzan/knovum) - Local-first knowledge workspace with on-device transcription and answers cited to the page or timestamp. `MIT` `Tauri/Rust+Vue 3`
 - 📖🔒🔁 [Kuku](https://kuku.mom) - Open-source local-first Markdown workspace for macOS with AI-assisted edits, backlinks, graph navigation, and encrypted sync. `MIT` `Tauri/Rust+TypeScript`
 - 📖 [Loofah](https://loofah.io/) - Local-first notes and meeting transcription for Apple Silicon Macs, with on-device transcription and ordinary Markdown files. `MIT` `Tauri/Rust+TypeScript`
 - 📖 [Markup](https://github.com/oratis/Markup) - Reader-first native macOS Markdown editor that renders notes like a web page and edits on demand, with a plain .md vault, wikilinks, backlinks, graph view, and full-text search. `MIT` `Tauri/Rust+TypeScript`
