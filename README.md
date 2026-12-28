@@ -62,6 +62,7 @@
 - 📖 [Leo](https://leo-editor.github.io/) - PIM, IDE, and outliner that accelerates the work flow of programmers, authors, and web designers. `MIT` `Python`
 - 📖 [Liubai](https://liubai.echovic.com/en/) - Mac-first Markdown editor that keeps every note as a plain .md file, with wiki links, backlinks, math, and Word export. `MIT` `Go/TypeScript`
 - 📖 [Loam](https://loam.md) - Native macOS Markdown notebook where every feature is a plugin and notes are kept as plain files on disk. `MIT` `Swift/SwiftUI`
+- 📖🤖🔒🔁 [Numen](https://github.com/jiva-studio/numen) - Desktop app for notes and learning with plain Markdown files, linked notes, a graph, and spaced-repetition flashcards; plugins add OCR, speech-to-text, and an AI agent with an MCP server. `AGPL-3.0` `Wails/Go+Vue`
 - 📖 [QOwnNotes](https://www.qownnotes.org/) - Open source plain-text file markdown note-taking application with Nextcloud / ownCloud integration. `GPL-2.0` `Qt/C++`
 - 📖 [Red Notebook](https://rednotebook.app/) - Open source desktop journal using plain-text files. `GPL-2.0` `Python/GTK`
 - 📕 [Revu](https://github.com/JuliusBrussee/revu-swift) - Local-first spaced repetition note-taking app for macOS with FSRS scheduling, Anki import, and study guides. `GPL-3.0` `Swift/SwiftUI`
