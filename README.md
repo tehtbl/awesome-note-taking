@@ -185,6 +185,7 @@
 - 📕🍎🤖🔒🔁 [Harbor](https://harbor.my) - Notes and document archive with OCR across scans, photos, and handwriting, plus searchable transcripts of recordings. Optional per-note end-to-end encryption, Evernote ENEX import, and an open-source CLI.
 - 📕🍎🤖🔁 [Heptabase](https://heptabase.com/) - Visual note-taking tool for learning complex topics, with whiteboard-based card organization.
 - 📕🍎🤖🔒🔁 [Inkdrop](https://www.inkdrop.info) - An app for organizing Markdown notes with E2EE sync. Available on macOS, Windows, Linux, iOS, and Android.
+- 📖 [Inkstone](https://inkstone.md) - WYSIWYG Markdown editor for macOS that works directly on plain .md files in any folder, including those written by coding agents.
 - 📕🔁 [JournalCalls](https://journalcalls.com) - Voice journal and note-taking over a phone call. Exports to Markdown and Notion.
 - 📕 [Leftline](https://github.com/tomarai85/leftline) - macOS sticky-note app (formerly Flote): Option+Space opens a note, and one click organizes scribbles into a title, key points, and a checklist using on-device AI or Claude.
 - 📖🍎🔁 [MDDock](https://mddock.com) - Local-first Markdown editor and AI knowledge base for macOS, Windows, iPhone, and iPad; opens any folder of .md files directly with optional cloud sync.
