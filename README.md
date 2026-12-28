@@ -211,6 +211,7 @@
 - 📕🍎🤖🔁 [OneNote](https://www.onenote.com) - Microsoft OneNote is a program for free-form information gathering and multi-user collaboration.
 - 📖🔁 [Paperloom](https://apps.apple.com/us/app/paperloom/id6777606993?mt=12) - Private Markdown notes and writing app for Mac with Scratch capture, optional iCloud sync, on-device autocomplete, and local CLI/MCP tools.
 - ⚠️ [Polar](https://getpolarized.io/) - An integrated reading environment to build your knowledge base. Website unreachable; appears abandoned.
+- 📕🔁 [RecallTree](https://recalltree.com/) - Web-based notebook that turns an editable outline into a visual knowledge tree, with notes-grounded review and optional AI-assisted creation.
 - 📕🍎🔒🔁 [Reflect](https://reflect.app/) - Fast, AI-powered note-taking app with end-to-end encryption. Available on Mac, Windows, web, and iOS.
 - 📖🔁 [Roam](https://roamresearch.com/) - A note-taking tool for networked thought.
 - 📖🔁 [SeqLog](https://seqlog.com/) - Native macOS outliner that keeps every note as a plain Markdown file on disk, with backlinks and ripgrep-backed search; history and sync run through an embedded Git client.
