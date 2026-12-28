@@ -262,6 +262,7 @@
 - 📕🍎🤖🔁 [Workflowy](https://workflowy.com) - Web-based organizational tool to create todo lists, notes, team projects, and more.
 - ⚠️ [Wridea](http://wridea.com) - Web service to organize and improve ideas and notes by sharing with friends. Website appears dead.
 - 📕🔁 [CallBro](https://callbro.ai/) - AI note taker, focus on meetings and online lectures without bots. Available on Mac. 
+- 📕 [ZoomMap](https://zoommap.app) - Layered knowledge map with nested cards, canvas links, and citations from imported sources.
 
 <p align="right"><a href="#contents">back to top</a></p>
 
