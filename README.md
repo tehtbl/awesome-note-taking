@@ -207,6 +207,7 @@
 - 📕 [Creatos](https://creatos.io) - Desktop AI canvas for macOS and Windows that puts PDFs, notes, and web pages on one board, so you can ask GPT, Claude, Gemini, or local Ollama models about them side by side.
 - 📕🍎🔁 [DEVONthink](https://www.devontechnologies.com/apps/devonthink) - macOS and iOS app for storing, organizing, and working on documents and notes.
 - 📕🍎 [Dicta](https://actnow.dev/dicta) - Native macOS and iPhone voice notes, meeting recording, and local transcription app (15-day free trial, one-time purchase, beta).
+- 📕 [echo99](https://www.echo99.app/) - Free AI note taker for Mac that records calls and lets you search your notes and transcripts.
 - 📕🍎🤖🔁 [Evernote](https://www.evernote.com) - An app designed for note-taking, organizing, task management, and archiving of different formats.
 - 📕🍎🤖🔁 [Flexnote](https://myflexnote.com) - Local-first visual workspace with YouTube video timestamp notes, an infinite canvas, PDF annotation, AI assistance, and optional WebDAV, S3, or OneDrive sync.
 - 📕🍎🤖 [Fond](https://keepfond.com) - Voice journal you talk to: transcribes what you say, keeps the people, places, and days of your life, and answers questions grounded in your own entries.
