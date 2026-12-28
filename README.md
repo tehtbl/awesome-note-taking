@@ -241,6 +241,7 @@
 - 📕🔁 [RecallTree](https://recalltree.com/) - Web-based notebook that turns an editable outline into a visual knowledge tree, with notes-grounded review and optional AI-assisted creation.
 - 📕🍎🔒🔁 [Reflect](https://reflect.app/) - Fast, AI-powered note-taking app with end-to-end encryption. Available on Mac, Windows, web, and iOS.
 - 📖🔁 [Roam](https://roamresearch.com/) - A note-taking tool for networked thought.
+- 📕🔒🔁 [Scrinium](https://scrinium-note.com/) - Browser-based Markdown notes with client-side encryption, encrypted device sync, and local full-text search.
 - 📖🔁 [SeqLog](https://seqlog.com/) - Native macOS outliner that keeps every note as a plain Markdown file on disk, with backlinks and ripgrep-backed search; history and sync run through an embedded Git client.
 - 📖🍎 [Simple Memo](https://simplememofast.com/) - iPhone quick-capture app that emails a short note to your own inbox and appends it to an Obsidian vault as Markdown, with Apple Watch, Siri, and on-device voice capture.
 - 📖🍎🤖🔁 [Simplenote](http://simplenote.com) - Available for iOS, Android, macOS, Windows, Linux, and the web. Supports Markdown.
