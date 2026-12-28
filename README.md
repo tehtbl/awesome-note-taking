@@ -139,6 +139,7 @@
 - 📖🔒🔁 [Kuku](https://kuku.mom) - Open-source local-first Markdown workspace for macOS with AI-assisted edits, backlinks, graph navigation, and encrypted sync. `MIT` `Tauri/Rust+TypeScript`
 - 📖 [Loofah](https://loofah.io/) - Local-first notes and meeting transcription for Apple Silicon Macs, with on-device transcription and ordinary Markdown files. `MIT` `Tauri/Rust+TypeScript`
 - 📖 [Markup](https://github.com/oratis/Markup) - Reader-first native macOS Markdown editor that renders notes like a web page and edits on demand, with a plain .md vault, wikilinks, backlinks, graph view, and full-text search. `MIT` `Tauri/Rust+TypeScript`
+- 📕 [NookNook](https://mrrealorg.github.io/NookNook/) - 100% offline note-taking desk for Windows with rich markdown notes, tasks, kanban board, meeting recorder, and optional AI chat with your own key. `MIT` `Tauri/Rust+JavaScript`
 - 📖🤖🔁 [NoteGen](https://github.com/codexu/note-gen) - Open-source, local-first Markdown note-taking app that captures scattered information and organizes it into structured notes with AI. `GPL-3.0` `Tauri/Rust+TypeScript`
 - 📖🤖🔁 [Noteriv](https://github.com/thejacedev/Noteriv) - Markdown note-taking app with wiki-links, backlinks, graph view, kanban, plugins, themes, and Git/WebDAV sync. `MIT` `Tauri/Rust+TypeScript`
 - 📖 [oats](https://github.com/ariso-ai/oats) - Open-source local-first macOS meeting-notes app with live transcription, speaker labels, AI summaries, and a fully offline on-device mode. `MIT` `Tauri/Rust+Vue`
