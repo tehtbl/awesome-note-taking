@@ -56,10 +56,12 @@
 - 📕🍎🔁 [DailyVox](https://github.com/intrepidkarthi/dailyvox) - Free AI voice diary for iOS with on-device transcription, mood tracking, Digital Twin, and knowledge graph. 100% offline, optional iCloud sync. `MIT` `Swift/SwiftUI`
 - 📖 [Fluster](https://fluster-one.vercel.app) - All-in-one note-taking solution for modern students and academics, powered by Rust with integrated AI. `?` `Rust/TypeScript`
 - 📖🍎🤖🔁 [GitJournal](https://github.com/GitJournal/GitJournal) - Open source markdown notes editor with integrated Git syncing. Supports iOS, Android, Linux, and macOS. `AGPL-3.0` `Flutter/Dart`
+- 📖 [Knopo](https://github.com/alkalim/Knopo) - Native macOS outliner with block trees, page and block references, embeds, queries, backlinks, and plain Markdown storage. `AGPL-3.0` `Swift/SwiftUI`
 - 📖 [Leo](https://leo-editor.github.io/) - PIM, IDE, and outliner that accelerates the work flow of programmers, authors, and web designers. `MIT` `Python`
 - 📖 [QOwnNotes](https://www.qownnotes.org/) - Open source plain-text file markdown note-taking application with Nextcloud / ownCloud integration. `GPL-2.0` `Qt/C++`
 - 📖 [Red Notebook](https://rednotebook.app/) - Open source desktop journal using plain-text files. `GPL-2.0` `Python/GTK`
 - 📕 [Revu](https://github.com/JuliusBrussee/revu-swift) - Local-first spaced repetition note-taking app for macOS with FSRS scheduling, Anki import, and study guides. `GPL-3.0` `Swift/SwiftUI`
+- 📕 [Rnote](https://rnote.flxzt.net/) - Open source vector-based drawing app for sketching, handwritten notes, and annotating documents and pictures. `GPL-3.0` `Rust/GTK`
 - 🤖🔁⚠️ [Tomboy](https://wiki.gnome.org/Apps/Tomboy) - GNOME desktop note-taking application for Linux, Windows, and macOS. Original project abandoned; see [tomboy-ng](https://github.com/tomboy-notes/tomboy-ng) for the active successor. `LGPL-2.1` `C#/Mono`
 - 📕 [treesheets](https://github.com/aardappel/treesheets) - Free form data organizer using hierarchical spreadsheet. `Zlib` `C++`
 - 📖 [Zim Desktop Wiki](https://zim-wiki.org/) - Open source multi-platform desktop GUI to manage a collection of local wiki pages. `GPL-2.0` `Python/GTK`
@@ -69,9 +71,11 @@
 ### CLI
 
 - 📖 [IWE](https://github.com/iwe-org/iwe) - A markdown-based knowledge management tool with CLI and LSP server. Turns markdown files into a navigable graph with backlinks and link completion. Works with VS Code, Neovim, Zed, and Helix. `Apache-2.0` `Rust`
+- 📖 [jn](https://github.com/joereynolds/jn) - A CLI note taker and task manager with fuzzy finding at the forefront. `MIT` `Nim`
 - 📕 [lifeos-cli](https://github.com/liujuanjuan1984/lifeos-cli) - A terminal-native LifeOS for notes, linked tasks, schedules, events, and timelogs. `Apache-2.0` `Python`
 - 📖 [nb](https://github.com/xwmx/nb) - A command line and local web note-taking, bookmarking, archiving, and knowledge base application. `AGPL-3.0` `Shell`
 - 📖 [todo-txt](https://github.com/todotxt/todo.txt-cli) - A simple and extensible shell script for managing your todo.txt file. `GPL-3.0` `Shell`
+- 📖 [Wenlan](https://github.com/wenlan-app/wenlan) - Local source-backed AI knowledge base for agents, with maintained Markdown pages, citations, and CLI, MCP, and HTTP access. `Apache-2.0` `Rust`
 - 📖 [zk](https://github.com/mickael-menu/zk) - A command-line tool helping you to maintain a plain text Zettelkasten or personal wiki. `GPL-3.0` `Go`
 
 <p align="right"><a href="#contents">back to top</a></p>
@@ -105,8 +109,10 @@
 - 📕🍎🤖🔒🔁 [AnyType](https://anytype.io/) - Open source local-first app for tasks, notes, and more with E2EE and cross-platform sync. `Source-available` `Electron/TypeScript`
 - 📖 [Bangle.io](https://bangle.io) - A free alternative to Notion that takes markdown notes saved right on your computer. `AGPL-3.0` `Web/TypeScript`
 - 📖 [btw](https://github.com/btw-so/btw) - Open source personal website builder. `GPL-3.0` `Electron/JavaScript`
+- 📕 [ChatCrystal](https://github.com/ZengLiangYi/ChatCrystal) - Local-first AI PKM for coding conversations that imports Claude Code, Cursor, Codex CLI, Trae, and GitHub Copilot chats into notes, with semantic search, tag graphs, Markdown export, and MCP memory. `Apache-2.0` `Electron/TypeScript`
 - 📖 [Linked](https://github.com/lostdesign/linked) - Forget less by daily journaling, completely offline, secure, and free. Supports macOS, Windows, and Linux. `GPL-3.0` `Electron/TypeScript`
 - 📖🍎🤖🔁 [Logseq](https://github.com/logseq/logseq) - Local-first, non-linear, outliner notebook for organizing and sharing your personal knowledge base. `AGPL-3.0` `Electron/ClojureScript`
+- 📕🍎🤖🔒🔁 [Nod](https://hellonod.app/) - Local-first AI meeting notetaker with on-device transcription, encrypted per-meeting files, and end-to-end encrypted sync. `Apache-2.0` `Electron/TypeScript`
 - ⚠️ [Notable](https://notable.app/) - Simple note-taking app based on VS Code Editor. No longer open source as of v1.6. `Proprietary` `Electron/TypeScript`
 - 📕🍎🤖🔁 [SiYuan](https://github.com/siyuan-note/siyuan) - A privacy-first, self-hosted, fully open source personal knowledge management software. `AGPL-3.0` `Electron/TypeScript+Go`
 - 📖🍎🤖🔒🔁 [Standard Notes](https://github.com/standardnotes/app) - A free, open-source, and completely encrypted notes app for macOS, Windows, Linux, iOS, and Android. `AGPL-3.0` `Electron/TypeScript`
@@ -119,8 +125,17 @@
 
 ### Tauri
 
+- 📖 [Binderus](https://github.com/binderus/binderus) - Local-first note-taking app with Notion-style WYSIWYG editing for plain text and Markdown, optional encrypted vaults, plugins, and themes. `MIT` `Tauri/Rust+TypeScript`
 - 📖🍎 [Char](https://github.com/fastrepl/char) - Open-source AI notepad for meetings with flexible AI stack and on-device storage. `GPL-3.0` `Tauri/Rust+TypeScript`
+- 📖 [Glyph](https://glyphformac.com/) - Offline-first macOS notes app built around local Markdown files, with search, tasks, and optional AI tools. Official builds are a one-time purchase after a 7-day trial. `AGPL-3.0` `Tauri/Rust+TypeScript`
+- 📖 [Glyph](https://github.com/hamidfzm/glyph) - Cross-platform Markdown viewer and editor with wikilinks, backlinks, multi-file workspaces, KaTeX math, Mermaid diagrams, and AI assistance. `MIT` `Tauri/Rust+TypeScript`
 - 📖 [Inkwell](https://github.com/4worlds4w-svg/inkwell) - Portable Markdown editor with split view, live preview, themes, templates, focus mode, and diff viewer. `Source-available` `Tauri/Rust`
+- 📖🔒🔁 [Kuku](https://kuku.mom) - Open-source local-first Markdown workspace for macOS with AI-assisted edits, backlinks, graph navigation, and encrypted sync. `MIT` `Tauri/Rust+TypeScript`
+- 📖 [Loofah](https://loofah.io/) - Local-first notes and meeting transcription for Apple Silicon Macs, with on-device transcription and ordinary Markdown files. `MIT` `Tauri/Rust+TypeScript`
+- 📖 [Markup](https://github.com/oratis/Markup) - Reader-first native macOS Markdown editor that renders notes like a web page and edits on demand, with a plain .md vault, wikilinks, backlinks, graph view, and full-text search. `MIT` `Tauri/Rust+TypeScript`
+- 📖🤖🔁 [NoteGen](https://github.com/codexu/note-gen) - Open-source, local-first Markdown note-taking app that captures scattered information and organizes it into structured notes with AI. `GPL-3.0` `Tauri/Rust+TypeScript`
+- 📖🤖🔁 [Noteriv](https://github.com/thejacedev/Noteriv) - Markdown note-taking app with wiki-links, backlinks, graph view, kanban, plugins, themes, and Git/WebDAV sync. `MIT` `Tauri/Rust+TypeScript`
+- 📖 [oats](https://github.com/ariso-ai/oats) - Open-source local-first macOS meeting-notes app with live transcription, speaker labels, AI summaries, and a fully offline on-device mode. `MIT` `Tauri/Rust+Vue`
 - 📖 [Stik](https://github.com/0xMassi/stik_app) - Instant thought capture for macOS. Global hotkey summons a post-it note, type and close. Notes stored as plain markdown files. `MIT` `Tauri/TypeScript+Rust`
 - 📕 [Treedome](https://codeberg.org/solver-orgz/treedome) - Open-source and local-first, encrypted note-taking application organized in tree-like structures. `AGPL-3.0` `Tauri/Rust`
 
@@ -130,7 +145,9 @@
 
 - 📖⚠️ [CodiMD](https://github.com/hackmdio/codimd) - The free software version of HackMD. See [HedgeDoc](https://hedgedoc.org/) for the active community fork. `AGPL-3.0` `Web/JavaScript`
 - 📖 [Docmost](https://github.com/docmost/docmost) - Open-source collaborative wiki and documentation software. Notion/Confluence alternative with real-time collaboration. `AGPL-3.0` `Web/TypeScript`
+- 📕 [DocsMint](https://github.com/HiAi-gg/docsmint) - Self-hosted document workspace with rich-text editing, hybrid search, and MCP access for AI agents. `Apache-2.0` `Web/TypeScript`
 - 📖 [Dokuwiki](https://www.dokuwiki.org/dokuwiki) - A simple to use and highly versatile open source wiki software that doesn't require a database. `GPL-2.0` `Web/PHP`
+- 📕🍎🤖🔁 [EdgeEver](https://github.com/tianma-if/edgeever) - AI-native notes and knowledge base workspace with a classic three-pane layout, rich notes, multi-device sync, web clipper, MCP, and self-hosted deployment. `AGPL-3.0` `Web/TypeScript`
 - 📖 [Ephe](https://github.com/unvalley/ephe) - A Markdown paper for daily todo and thoughts. Privacy first, OSS, local-only. `MIT` `Web/TypeScript`
 - 📖 [Flatnotes](https://github.com/dullage/flatnotes) - Self-hosted, database-less, plain-text markdown note-taking app. `MIT` `Python/Vue`
 - 📖 [Fossil](https://www2.fossil-scm.org/home/doc/trunk/www/index.wiki) - Source control software with built-in standalone wiki pages. `BSD-2-Clause` `C`
@@ -138,45 +155,62 @@
 - 📕 [Hypothes.is](https://hypothes.is/) - Annotate anything online. `BSD-2-Clause` `Web/Python`
 - 📖🍎🤖🔒🔁 [Joplin](https://joplinapp.org/) - Open source note taking app that supports synchronization with E2EE. Available on Windows, Linux, macOS, iOS, Android, and CLI. Supports import from Evernote. `AGPL-3.0` `Electron+React Native/TypeScript`
 - 📕⚠️ [Laverna](https://laverna.cc) - Evernote-like note-taking web application with a Markdown editor. Abandoned since 2018. `MPL-2.0` `Web/JavaScript`
-- 📖 [localmd](https://localmd.app) - Browser-only knowledge base over a local folder of Markdown, PDFs and EPUBs, with a built-in AI agent whose citations click back to the exact paragraph. No backend or account; Chrome/Edge only. `MIT` `Web/TypeScript`
+- 📖 [localmd](https://localmd.app) - Browser-only knowledge base over a local folder of Markdown, PDFs, and EPUBs, with a built-in AI agent whose citations link back to the exact paragraph. `MIT` `Web/TypeScript`
 - 📖🔁 [Memos](https://github.com/usememos/memos) - Lightweight, self-hosted memo hub. Privacy first. `MIT` `Go/React`
 - 📖 [NattyNote](https://github.com/ahmedelq/NattyNote) - A free, open-source browser extension to take time-stamped YouTube notes. `GPL-3.0` `Browser Extension/JavaScript`
 - 📖⚠️ [Neuron](https://neuron.zettel.page/) - Open-source app for managing plain-text notes in Zettelkasten style. Superseded by Emanote. `AGPL-3.0` `Haskell`
 - 📖🍎🤖🔒🔁 [Notesnook](https://github.com/streetwriters/notesnook) - Fully open source and end-to-end encrypted note-taking app available on all platforms. `GPL-3.0` `Web/TypeScript`
+- 📖🍎🤖🔒🔁 [Open Keep](https://github.com/HotshotJacko1/Open-Keep) - Privacy-focused, open source notes app with Markdown support, encrypted cloud sync, and no ads or tracking. Available on Android, iOS, and web. `AGPL-3.0` `Web/TypeScript`
 - 📖 [Outline](https://github.com/outline/outline) - Fast, collaborative team knowledge base. Self-hosted or cloud. `BSL-1.1` `Web/TypeScript`
 - 📖 [SilverBullet](https://github.com/silverbulletmd/silverbullet) - Free, open-source self-hosted PWA for markdown notes. `MIT` `TypeScript/Go`
 - 📕 [Solo](https://github.com/johnSamilin/solo) - Minimalistic private note-taking app with focus on typography. `MIT` `Web/TypeScript`
+- 📖 [tela](https://telawiki.com) - Self-hostable, markdown-native team wiki with a built-in MCP server so AI agents can read and write it, plus live collaboration and semantic search. `AGPL-3.0` `Go/React`
 - 📖 [TiddlyWiki](https://github.com/TiddlyWiki/TiddlyWiki5) - A self-contained JavaScript wiki for the browser, Node.js, AWS Lambda, and more. `BSD-3-Clause` `Web/JavaScript`
+- 📖🔁 [Write Wall](https://github.com/gcko/Write-Wall) - Free, open-source Chrome extension markdown scratchpad that syncs via your Chrome account with no servers or accounts. `CC-BY-SA-4.0` `Browser Extension/TypeScript`
 
 <p align="right"><a href="#contents">back to top</a></p>
 
 ## Proprietary
 
+- 📕🍎 [100 Notes Studio](https://apps.apple.com/app/id6798813048) - Handwriting, typed notes, and PDF markup for iPad and iPhone, with page-attached audio and on-device handwriting and PDF text recognition. Free with a one-time upgrade.
 - 📖🍎 [Bear](https://bear.app/) - Beautiful, flexible writing app for notes and prose. Apple platforms only (Mac, iPhone, iPad). Sync via iCloud with Bear Pro.
 - 📕🍎🤖🔁 [Capacities](https://capacities.io/) - Object-based note-taking app for networked thinking. Available on macOS, Windows, Linux, web, iOS, and Android.
 - 📕🍎🤖🔁 [Craft](https://www.craft.do/) - Beautiful native document editor for Mac, iPad, iPhone, Android, and Windows with real-time collaboration.
 - 📕🍎🔁 [DEVONthink](https://www.devontechnologies.com/apps/devonthink) - macOS and iOS app for storing, organizing, and working on documents and notes.
 - 📕🍎🤖🔁 [Evernote](https://www.evernote.com) - An app designed for note-taking, organizing, task management, and archiving of different formats.
+- 📕🍎🤖🔁 [Flexnote](https://myflexnote.com) - Local-first visual workspace with YouTube video timestamp notes, an infinite canvas, PDF annotation, AI assistance, and optional WebDAV, S3, or OneDrive sync.
+- 📕🍎🤖 [Fond](https://keepfond.com) - Voice journal you talk to: transcribes what you say, keeps the people, places, and days of your life, and answers questions grounded in your own entries.
 - 📕🍎🤖🔁 [Google Keep](https://keep.google.com) - Google Keep is a note-taking service developed by Google. Available on the web and as a mobile app.
 - 📖 [HackMD](https://hackmd.io) - Helps developers write better documents and build active communities with open collaboration.
+- 📕🍎🤖🔒🔁 [Harbor](https://harbor.my) - Notes and document archive with OCR across scans, photos, and handwriting, plus searchable transcripts of recordings. Optional per-note end-to-end encryption, Evernote ENEX import, and an open-source CLI.
 - 📕🍎🤖🔁 [Heptabase](https://heptabase.com/) - Visual note-taking tool for learning complex topics, with whiteboard-based card organization.
 - 📕🍎🤖🔒🔁 [Inkdrop](https://www.inkdrop.info) - An app for organizing Markdown notes with E2EE sync. Available on macOS, Windows, Linux, iOS, and Android.
 - 📕🔁 [JournalCalls](https://journalcalls.com) - Voice journal and note-taking over a phone call. Exports to Markdown and Notion.
+- 📕 [Leftline](https://github.com/tomarai85/leftline) - macOS sticky-note app (formerly Flote): Option+Space opens a note, and one click organizes scribbles into a title, key points, and a checklist using on-device AI or Claude.
+- 📖🍎🔁 [MDDock](https://mddock.com) - Local-first Markdown editor and AI knowledge base for macOS, Windows, iPhone, and iPad; opens any folder of .md files directly with optional cloud sync.
 - 📖 [MDLook](https://mdlook.com) ([GitHub](https://github.com/djosci/MDLook)) - Portable offline Markdown editor for Windows using WebView2, with live preview, dark mode, KaTeX math, and Mermaid diagrams.
 - 📕🍎🔁 [Mem](https://get.mem.ai/) - AI-powered self-organizing workspace for notes and knowledge. Available on web and iOS.
+- 📕 [Mindly AI](https://mindly-ai.com) - AI-powered second brain for macOS that auto-organizes notes, links, files, and voice with AI tags, summaries, and visual mind maps.
+- 📕🤖 [MindMap Chat](https://mindmapchat.app/) - Visual knowledge map where every node is its own AI chat context, with offline semantic search and local storage encrypted at rest. Available on Windows, macOS, Linux, and Android.
 - 📕🍎🔁 [MindMirror](https://mindmirror.app) - Note app for busy minds with AI search and smart organization. iOS available, Android coming soon.
 - 📕🔁 [MindWork](https://mindwork.it.com/) - A Cursor-like AI workspace for deep and focused personal knowledge management.
+- 📖 [Minibase](https://www.minibase.md) - Chrome and Firefox extension plus macOS menu bar app that saves any webpage as clean Markdown to a local vault, with a built-in MCP server exposing the vault to Claude.
+- 📕🍎🔁 [MirrorNotes](https://mirrornotes.org) - Private AI journaling app for iPhone. All AI — daily reflection prompts, mood tracking, and Ask-your-journal queries — runs entirely on-device, and journal text never leaves your device.
+- 📖 [monthlet](https://monthlet.ai) - AI note-taking app for macOS and Windows that writes the whole note, layout included, and saves it as a plain HTML file in a local folder you choose. Free with your own AI API key.
 - 📕🍎🤖🔁 [Notebook](https://www.zoho.com/notebook) - Mobile, web, and desktop app to take multiple forms of notes, from Zoho.
+- 📖 [NoteLoom](https://noteloom.cc) - Browser-based note editor that works on top of a local folder of plain Markdown files, with wiki links, backlinks, and a graph view; no install or account needed.
 - 📖🍎🔁 [NotePlan](https://noteplan.co) - Combines tasks, notes, and calendar all in one place. Available on Mac and iOS.
 - 📕🍎🤖🔁 [Notion](https://notion.so) - All-in-one workspace for notes, docs, wikis, projects, and collaboration.
+- 📖 [Notula](https://notula.org) - Free desktop editor for the Markdown kept in a git repository, with comment threads committed beside the documents. Available on macOS, Windows, and Linux.
 - 📖🍎🔒🔁 [Obsidian](https://obsidian.md/) - Free for personal use app that works on top of a local folder of plain text Markdown files. Optional E2EE sync via Obsidian Sync.
 - 📖 [Octarine](https://octarine.app/) - A fast, lightweight tool for writing, planning, and organizing in Markdown that stays yours.
 - ⚠️ [OktoNote](https://oktonote.app) - An AI-first note-taking app that auto-organizes notes into searchable cards. Website unreachable; status unclear.
 - 📕🍎🤖🔁 [OneNote](https://www.onenote.com) - Microsoft OneNote is a program for free-form information gathering and multi-user collaboration.
+- 📖🔁 [Paperloom](https://apps.apple.com/us/app/paperloom/id6777606993?mt=12) - Private Markdown notes and writing app for Mac with Scratch capture, optional iCloud sync, on-device autocomplete, and local CLI/MCP tools.
 - ⚠️ [Polar](https://getpolarized.io/) - An integrated reading environment to build your knowledge base. Website unreachable; appears abandoned.
 - 📕🍎🔒🔁 [Reflect](https://reflect.app/) - Fast, AI-powered note-taking app with end-to-end encryption. Available on Mac, Windows, web, and iOS.
 - 📖🔁 [Roam](https://roamresearch.com/) - A note-taking tool for networked thought.
-- 📖 [Save](https://www.savemarkdown.co) - Chrome extension and macOS menu bar app that saves any webpage as clean Markdown to a local vault, with a built-in MCP server exposing the vault to Claude.
+- 📖🔁 [SeqLog](https://seqlog.com/) - Native macOS outliner that keeps every note as a plain Markdown file on disk, with backlinks and ripgrep-backed search; history and sync run through an embedded Git client.
 - 📖🍎🤖🔁 [Simplenote](http://simplenote.com) - Available for iOS, Android, macOS, Windows, Linux, and the web. Supports Markdown.
 - 📕🍎🤖🔁 [Somnote](http://somcloud.com/about/somnote) - Record and save important information, ideas, and moments. Available for multiple platforms.
 - 🤖 [Squid](http://squidnotes.com) - Android app to take digital handwritten notes for class, work, or fun. Markup PDFs and sign documents.
