@@ -207,6 +207,7 @@
 - 📖 [Chat to Markdown](https://chattomarkdown.com) - Chrome extension that turns ChatGPT, Claude, and Gemini chats into Markdown notes in a local folder or Obsidian vault, and keeps them updated as the chat continues.
 - 📕🔁 [Codexum](https://codexum.ai/) - Team wiki and knowledge base with live co-editing, comments, version history, and search by meaning; spaces can be published as a docs site.
 - 📖🍎 [Coffee](https://coffeetext.app) - Native Markdown notes app for Mac, Windows, iPhone, and iPad that keeps notes as plain .md files in a folder you choose, with sums, currencies, and time zones answered beside the line.
+- 📕 [Cotton for Independent Researchers](https://www.heycotton.app/for/independent-researchers) - Research assistant for independent researchers that collects quotes with their links and dates, writes up open tabs, and shares findings as one link.
 - 📕🍎🤖🔁 [Craft](https://www.craft.do/) - Beautiful native document editor for Mac, iPad, iPhone, Android, and Windows with real-time collaboration.
 - 📕 [Creatos](https://creatos.io) - Desktop AI canvas for macOS and Windows that puts PDFs, notes, and web pages on one board, so you can ask GPT, Claude, Gemini, or local Ollama models about them side by side.
 - 📕🍎🔁 [DEVONthink](https://www.devontechnologies.com/apps/devonthink) - macOS and iOS app for storing, organizing, and working on documents and notes.
