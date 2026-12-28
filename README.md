@@ -187,6 +187,7 @@
 ## Proprietary
 
 - 📕🍎 [100 Notes Studio](https://apps.apple.com/app/id6798813048) - Handwriting, typed notes, and PDF markup for iPad and iPhone, with page-attached audio and on-device handwriting and PDF text recognition. Free with a one-time upgrade.
+- 📖🍎🔁 [Abyss](https://abyss.md) - Native Mac Markdown editor that styles plain .md files in place, with wikilinks, JSON Canvas boards, iCloud Drive sync, and an iPhone and iPad app.
 - 📕 [Barside](https://www.barside.space/) - Local-first desktop app for Windows, macOS, and Linux with linked notes, a note map, tasks, a reading inbox, and an AI assistant that uses your own AI account.
 - 📖🍎 [Bear](https://bear.app/) - Beautiful, flexible writing app for notes and prose. Apple platforms only (Mac, iPhone, iPad). Sync via iCloud with Bear Pro.
 - 📕🍎🤖🔁 [Capacities](https://capacities.io/) - Object-based note-taking app for networked thinking. Available on macOS, Windows, Linux, web, iOS, and Android.
