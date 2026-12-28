@@ -202,6 +202,7 @@
 - 📖🍎🔁 [Abyss](https://abyss.md) - Native Mac Markdown editor that styles plain .md files in place, with wikilinks, JSON Canvas boards, iCloud Drive sync, and an iPhone and iPad app.
 - 📕 [Barside](https://www.barside.space/) - Local-first desktop app for Windows, macOS, and Linux with linked notes, a note map, tasks, a reading inbox, and an AI assistant that uses your own AI account.
 - 📖🍎 [Bear](https://bear.app/) - Beautiful, flexible writing app for notes and prose. Apple platforms only (Mac, iPhone, iPad). Sync via iCloud with Bear Pro.
+- 📕 [Can](https://can.zeeland.studio/) - Local-first infinite canvas for macOS and web combining notes, documents, mind maps, and flowcharts with zero login required.
 - 📕🍎🤖🔁 [Capacities](https://capacities.io/) - Object-based note-taking app for networked thinking. Available on macOS, Windows, Linux, web, iOS, and Android.
 - 📖 [Chat to Markdown](https://chattomarkdown.com) - Chrome extension that turns ChatGPT, Claude, and Gemini chats into Markdown notes in a local folder or Obsidian vault, and keeps them updated as the chat continues.
 - 📖🍎 [Coffee](https://coffeetext.app) - Native Markdown notes app for Mac, Windows, iPhone, and iPad that keeps notes as plain .md files in a folder you choose, with sums, currencies, and time zones answered beside the line.
