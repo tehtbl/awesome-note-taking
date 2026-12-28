@@ -59,6 +59,7 @@
 - 📖🍎🤖🔁 [GitJournal](https://github.com/GitJournal/GitJournal) - Open source markdown notes editor with integrated Git syncing. Supports iOS, Android, Linux, and macOS. `AGPL-3.0` `Flutter/Dart`
 - 📖 [Knopo](https://github.com/alkalim/Knopo) - Native macOS outliner with block trees, page and block references, embeds, queries, backlinks, and plain Markdown storage. `AGPL-3.0` `Swift/SwiftUI`
 - 📕🔁 [Koru](https://github.com/koruworks/mono) - Local-first workspace for notes, docs, and files with terminal tabs, direct device sync, and a local MCP server. Imports Evernote, Notion, OneNote, Google Docs, and Markdown. `MPL-2.0` `Rust`
+- 📖 [Leafnote](https://github.com/chtj1024/leafnote) - Lightweight, offline, Notion-style block Markdown editor for Windows that edits local .md files directly. `MIT` `C#/WebView2/Node.js`
 - 📖 [Leo](https://leo-editor.github.io/) - PIM, IDE, and outliner that accelerates the work flow of programmers, authors, and web designers. `MIT` `Python`
 - 📖 [Liubai](https://liubai.echovic.com/en/) - Mac-first Markdown editor that keeps every note as a plain .md file, with wiki links, backlinks, math, and Word export. `MIT` `Go/TypeScript`
 - 📖 [Loam](https://loam.md) - Native macOS Markdown notebook where every feature is a plugin and notes are kept as plain files on disk. `MIT` `Swift/SwiftUI`
