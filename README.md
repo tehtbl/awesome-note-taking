@@ -200,6 +200,7 @@
 - 📖 [Inkstone](https://inkstone.md) - WYSIWYG Markdown editor for macOS that works directly on plain .md files in any folder, including those written by coding agents.
 - 📕🔁 [JournalCalls](https://journalcalls.com) - Voice journal and note-taking over a phone call. Exports to Markdown and Notion.
 - 📕 [Leftline](https://github.com/tomarai85/leftline) - macOS sticky-note app (formerly Flote): Option+Space opens a note, and one click organizes scribbles into a title, key points, and a checklist using on-device AI or Claude.
+- 📕🍎🤖 [LocArk](https://locark.com/) - Local-first personal workspace with free Markdown notes, password records, and Inbox on macOS, Windows, iPhone, iPad, and Android; new workspaces are locally encrypted, and kanban boards and mind maps require Pro.
 - 📖🍎🔁 [MDDock](https://mddock.com) - Local-first Markdown editor and AI knowledge base for macOS, Windows, iPhone, and iPad; opens any folder of .md files directly with optional cloud sync.
 - 📖 [MDLook](https://mdlook.com) ([GitHub](https://github.com/djosci/MDLook)) - Portable offline Markdown editor for Windows using WebView2, with live preview, dark mode, KaTeX math, and Mermaid diagrams.
 - 📕🍎🔁 [Mem](https://get.mem.ai/) - AI-powered self-organizing workspace for notes and knowledge. Available on web and iOS.
