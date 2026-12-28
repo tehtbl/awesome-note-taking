@@ -116,6 +116,7 @@
 - 📕🍎🤖🔒🔁 [Nod](https://hellonod.app/) - Local-first AI meeting notetaker with on-device transcription, encrypted per-meeting files, and end-to-end encrypted sync. `Apache-2.0` `Electron/TypeScript`
 - ⚠️ [Notable](https://notable.app/) - Simple note-taking app based on VS Code Editor. No longer open source as of v1.6. `Proprietary` `Electron/TypeScript`
 - 📖🔁 [PinSlip](https://github.com/homerious/pinslip) - Local-first sticky note desktop app with Markdown support, Git sync, and a built-in MCP server. `MIT` `Electron/TypeScript+Go`
+- 📖 [Ritemark](https://ritemark.app) - Markdown writing app where an AI agent (Claude Code, Codex, or OpenCode) works directly in your local notes and documents. `MIT` `Electron/TypeScript`
 - 📕🍎🤖🔁 [SiYuan](https://github.com/siyuan-note/siyuan) - A privacy-first, self-hosted, fully open source personal knowledge management software. `AGPL-3.0` `Electron/TypeScript+Go`
 - 📖🍎🤖🔒🔁 [Standard Notes](https://github.com/standardnotes/app) - A free, open-source, and completely encrypted notes app for macOS, Windows, Linux, iOS, and Android. `AGPL-3.0` `Electron/TypeScript`
 - 📖 [SwarmVault](https://github.com/swarmclawai/swarmvault) - Local-first RAG knowledge base compiler with persistent markdown wiki, knowledge graph, hybrid SQLite FTS and embeddings, contradiction detection, and built-in MCP server. `MIT` `Node.js/TypeScript`
