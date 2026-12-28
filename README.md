@@ -189,6 +189,7 @@
 - 📕🔁 [MindWork](https://mindwork.it.com/) - A Cursor-like AI workspace for deep and focused personal knowledge management.
 - 📖 [Minibase](https://www.minibase.md) - Chrome and Firefox extension plus macOS menu bar app that saves any webpage as clean Markdown to a local vault, with a built-in MCP server exposing the vault to Claude.
 - 📕🍎🔁 [MirrorNotes](https://mirrornotes.org) - Private AI journaling app for iPhone. All AI — daily reflection prompts, mood tracking, and Ask-your-journal queries — runs entirely on-device, and journal text never leaves your device.
+- 📖 [monthlet](https://monthlet.ai) - AI note-taking app for macOS and Windows that writes the whole note, layout included, and saves it as a plain HTML file in a local folder you choose. Free with your own AI API key.
 - 📕🍎🤖🔁 [Notebook](https://www.zoho.com/notebook) - Mobile, web, and desktop app to take multiple forms of notes, from Zoho.
 - 📖 [NoteLoom](https://noteloom.cc) - Browser-based note editor that works on top of a local folder of plain Markdown files, with wiki links, backlinks, and a graph view; no install or account needed.
 - 📖🍎🔁 [NotePlan](https://noteplan.co) - Combines tasks, notes, and calendar all in one place. Available on Mac and iOS.
