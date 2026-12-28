@@ -137,6 +137,7 @@
 - 📖🤖🔁 [NoteGen](https://github.com/codexu/note-gen) - Open-source, local-first Markdown note-taking app that captures scattered information and organizes it into structured notes with AI. `GPL-3.0` `Tauri/Rust+TypeScript`
 - 📖🤖🔁 [Noteriv](https://github.com/thejacedev/Noteriv) - Markdown note-taking app with wiki-links, backlinks, graph view, kanban, plugins, themes, and Git/WebDAV sync. `MIT` `Tauri/Rust+TypeScript`
 - 📖 [oats](https://github.com/ariso-ai/oats) - Open-source local-first macOS meeting-notes app with live transcription, speaker labels, AI summaries, and a fully offline on-device mode. `MIT` `Tauri/Rust+Vue`
+- 📕🤖🔁 [OmniVault](https://github.com/webtools-dotcom/OmniVault) - Local-first vault for notes, links, and screenshots that syncs between Android and Windows over Wi-Fi, with no server or account. `MIT` `Tauri/Rust+TypeScript`
 - 📖 [Stik](https://github.com/0xMassi/stik_app) - Instant thought capture for macOS. Global hotkey summons a post-it note, type and close. Notes stored as plain markdown files. `MIT` `Tauri/TypeScript+Rust`
 - 📕 [Treedome](https://codeberg.org/solver-orgz/treedome) - Open-source and local-first, encrypted note-taking application organized in tree-like structures. `AGPL-3.0` `Tauri/Rust`
 
