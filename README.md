@@ -231,6 +231,7 @@
 - 📕🍎🤖🔁 [Gistr](https://gistr.so) - AI notebook that turns videos, articles, PDFs, and podcasts into cited notes, flashcards, and quizzes. Chrome and Firefox extension, iOS and Android apps.
 - 📕🍎🤖🔁 [Google Keep](https://keep.google.com) - Google Keep is a note-taking service developed by Google. Available on the web and as a mobile app.
 - 📖 [HackMD](https://hackmd.io) - Helps developers write better documents and build active communities with open collaboration.
+- 📖🍎🔁 [handy.md](https://handy.md) - Native Markdown notes app for Mac, iPhone, and iPad that keeps each note as a plain .md file, with boards, mind maps, and Mermaid diagrams drawn inside the note. Free to write in; a one-time purchase on iPhone and iPad adds iCloud or WebDAV sync.
 - 📕🍎🤖🔒🔁 [Harbor](https://harbor.my) - Notes and document archive with OCR across scans, photos, and handwriting, plus searchable transcripts of recordings. Optional per-note end-to-end encryption, Evernote ENEX import, and an open-source CLI.
 - 📕🍎🔁 [Helicon](https://helicon.pages.dev/) - PDF and EPUB reader for iPhone and iPad with margin notes you type or draw in, spaced review of your notes, Markdown export, and iCloud sync.
 - 📕🍎🤖🔁 [Heptabase](https://heptabase.com/) - Visual note-taking tool for learning complex topics, with whiteboard-based card organization.
