@@ -54,7 +54,6 @@
 - 📖🤖 [Aether Omni](https://github.com/12kareem2323-png/aether-omni) - Local-first Markdown notebook for macOS with inline whiteboards and drawing, plus an Android preview. `MIT` `Swift/SwiftUI`
 - 📕🍎🤖🔁 [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) - Open source alternative to Notion. Supports macOS, Windows, Linux, iOS, and Android. `AGPL-3.0` `Flutter/Dart`
 - 📕 [Cherrytree](http://www.giuspen.com/cherrytree) - A hierarchical note-taking app featuring rich text and syntax highlighting. `GPL-3.0` `Qt/C++`
-- 📕🍎🔁 [DailyVox](https://github.com/intrepidkarthi/dailyvox) - Free AI voice diary for iOS with on-device transcription, mood tracking, Digital Twin, and knowledge graph. 100% offline, optional iCloud sync. `MIT` `Swift/SwiftUI`
 - 📕🍎🔁 [Flowie](https://github.com/wesleyel/flowie) - Fast, keyboard-first outliner with backlinks, live mirrors, and native LaTeX math; notes stay local with optional iCloud or self-hosted sync. `GPL-3.0` `Rust/GPUI`
 - 📖 [Fluster](https://fluster-one.vercel.app) - All-in-one note-taking solution for modern students and academics, powered by Rust with integrated AI. `?` `Rust/TypeScript`
 - 📖 [Folio](https://github.com/iK4w4/Folio) - Portable offline Markdown notes app for Windows with plain files on disk and instant autosave. `MIT` `Rust`
@@ -221,6 +220,7 @@
 - 📕 [Cotton for Independent Researchers](https://www.heycotton.app/for/independent-researchers) - Research assistant for independent researchers that collects quotes with their links and dates, writes up open tabs, and shares findings as one link.
 - 📕🍎🤖🔁 [Craft](https://www.craft.do/) - Beautiful native document editor for Mac, iPad, iPhone, Android, and Windows with real-time collaboration.
 - 📕 [Creatos](https://creatos.io) - Desktop AI canvas for macOS and Windows that puts PDFs, notes, and web pages on one board, so you can ask GPT, Claude, Gemini, or local Ollama models about them side by side.
+- 📕🍎🤖 [DailyVox](https://getdailyvox.com/?utm_source=awesome-note-taking&utm_medium=listing) - Free voice journal for iPhone, iPad and Android. You talk and the phone transcribes the entry on the device, with no account; optional iCloud sync on iPhone. App code is MIT on GitHub, the Twin engine is proprietary.
 - 📕🍎🔁 [DEVONthink](https://www.devontechnologies.com/apps/devonthink) - macOS and iOS app for storing, organizing, and working on documents and notes.
 - 📕🍎 [Dicta](https://actnow.dev/dicta) - Native macOS and iPhone voice notes, meeting recording, and local transcription app (15-day free trial, one-time purchase, beta).
 - 📕 [echo99](https://www.echo99.app/) - Free AI note taker for Mac that records calls and lets you search your notes and transcripts.
