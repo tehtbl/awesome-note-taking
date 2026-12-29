@@ -65,6 +65,7 @@
 - 📖 [Leo](https://leo-editor.github.io/) - PIM, IDE, and outliner that accelerates the work flow of programmers, authors, and web designers. `MIT` `Python`
 - 📖 [Liubai](https://liubai.echovic.com/en/) - Mac-first Markdown editor that keeps every note as a plain .md file, with wiki links, backlinks, math, and Word export. `MIT` `Go/TypeScript`
 - 📖 [Loam](https://loam.md) - Native macOS Markdown notebook where every feature is a plugin and notes are kept as plain files on disk. `MIT` `Swift/SwiftUI`
+- 📖 [Margin](https://marginformac.com/) - Markdown notebook in the macOS menu bar that runs SQL, calculations, and HTML inside notes kept as plain .md files. Requires macOS 26 or later. `MIT` `Swift/TypeScript`
 - 📕 [Metis](https://github.com/crueber/metis) - Local-first knowledge workspace with block pages, embedded databases, diagrams, whiteboards, and a self-hosted team server. `MIT` `Go`
 - 📕🤖🔁 [Noteelus](https://github.com/Noteelus/Noteelus) - Offline-first Markdown notes app for macOS, Windows, and Android with live math tables, charts, offline maps, Spaces, whiteboards, and optional Google Drive sync. `AGPL-3.0` `Kotlin Multiplatform/Compose`
 - 📖🤖🔒🔁 [Numen](https://github.com/jiva-studio/numen) - Desktop app for notes and learning with plain Markdown files, linked notes, a graph, and spaced-repetition flashcards; plugins add OCR, speech-to-text, and an AI agent with an MCP server. `AGPL-3.0` `Wails/Go+Vue`
