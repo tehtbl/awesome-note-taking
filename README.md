@@ -224,6 +224,7 @@
 - 📕🍎🔁 [DEVONthink](https://www.devontechnologies.com/apps/devonthink) - macOS and iOS app for storing, organizing, and working on documents and notes.
 - 📕🍎 [Dicta](https://actnow.dev/dicta) - Native macOS and iPhone voice notes, meeting recording, and local transcription app (15-day free trial, one-time purchase, beta).
 - 📕 [echo99](https://www.echo99.app/) - Free AI note taker for Mac that records calls and lets you search your notes and transcripts.
+- 📕 [Enhanciar](https://enhanciar.in) - Company knowledge app that answers questions from a team's Slack, Gmail, Google Drive and Notion with a link to the source of each answer. Web app, paid plans.
 - 📕🍎🤖🔁 [Evernote](https://www.evernote.com) - An app designed for note-taking, organizing, task management, and archiving of different formats.
 - 📕🍎🤖🔁 [Ferry](https://ferrynotes.com) - Sticky notes that float on the desktop on Windows, macOS, and Linux, in sync with home-screen widgets on iOS and Android.
 - 📕🍎🤖🔁 [Flexnote](https://myflexnote.com) - Local-first visual workspace with YouTube video timestamp notes, an infinite canvas, PDF annotation, AI assistance, and optional WebDAV, S3, or OneDrive sync.
