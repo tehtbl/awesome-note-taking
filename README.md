@@ -227,6 +227,7 @@
 - 📕🍎🤖🔁 [Evernote](https://www.evernote.com) - An app designed for note-taking, organizing, task management, and archiving of different formats.
 - 📕🍎🤖🔁 [Ferry](https://ferrynotes.com) - Sticky notes that float on the desktop on Windows, macOS, and Linux, in sync with home-screen widgets on iOS and Android.
 - 📕🍎🤖🔁 [Flexnote](https://myflexnote.com) - Local-first visual workspace with YouTube video timestamp notes, an infinite canvas, PDF annotation, AI assistance, and optional WebDAV, S3, or OneDrive sync.
+- 📖 [Folia for Mac](https://www.foliapad.com/) - Markdown notepad that edits files in your own folders and lets you float a note above other apps.
 - 📕🍎🤖 [Fond](https://keepfond.com) - Voice journal you talk to: transcribes what you say, keeps the people, places, and days of your life, and answers questions grounded in your own entries.
 - 📕🍎🤖🔁 [Gistr](https://gistr.so) - AI notebook that turns videos, articles, PDFs, and podcasts into cited notes, flashcards, and quizzes. Chrome and Firefox extension, iOS and Android apps.
 - 📕🍎🤖🔁 [Google Keep](https://keep.google.com) - Google Keep is a note-taking service developed by Google. Available on the web and as a mobile app.
