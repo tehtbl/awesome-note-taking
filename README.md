@@ -190,6 +190,7 @@
 - 📖 [localmd](https://localmd.app) - Browser-only knowledge base over a local folder of Markdown, PDFs, and EPUBs, with a built-in AI agent whose citations link back to the exact paragraph. `MIT` `Web/TypeScript`
 - 📖🔁 [Memos](https://github.com/usememos/memos) - Lightweight, self-hosted memo hub. Privacy first. `MIT` `Go/React`
 - 📕🔁 [MonoMap](https://monomap.app/) - Keyboard-first, local-first mind map and kanban board; maps live in IndexedDB on your device with optional cross-device sync. `MIT` `Svelte/TypeScript`
+- 📕 [NexusSpace](https://github.com/Robby56962354/nexusspace) - Offline endless whiteboard for notes, tasks and long texts on Windows, Linux and the web. `MIT` `HTML/JavaScript/Python/C#`
 - 📖 [NattyNote](https://github.com/ahmedelq/NattyNote) - A free, open-source browser extension to take time-stamped YouTube notes. `GPL-3.0` `Browser Extension/JavaScript`
 - 📖⚠️ [Neuron](https://neuron.zettel.page/) - Open-source app for managing plain-text notes in Zettelkasten style. Superseded by Emanote. `AGPL-3.0` `Haskell`
 - 📖🍎🤖🔒🔁 [Notesnook](https://github.com/streetwriters/notesnook) - Fully open source and end-to-end encrypted note-taking app available on all platforms. `GPL-3.0` `Web/TypeScript`
