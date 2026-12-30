@@ -279,6 +279,7 @@
 - 📕🍎🔒🔁 [Reflect](https://reflect.app/) - Fast, AI-powered note-taking app with end-to-end encryption. Available on Mac, Windows, web, and iOS.
 - 📕🍎🔁 [Remindly](https://www.remindly.com/) - Light, fast notes with reminders for Mac, iPhone, iPad, and the web. Quick capture from any app, Evernote import, Markdown export, and Claude/ChatGPT access over MCP.
 - 📕🔁 [Renota](https://www.werenota.com) - Chrome extension that answers questions about selected text with numbered citations and saves the answers to a searchable knowledge base, exportable as Markdown, HTML, or PDF.
+- 📕🍎 [Retenu](https://retenu.app/en/) - iPhone app that turns the Instagram, TikTok, and Facebook videos you share to it into structured, searchable notes filed by theme, with a web view for reading them on a computer. Free trial credits, then paid plans.
 - 📕 [RoadMax](https://roadmax.dskforge.com/) - Desktop whiteboard for linking notes to source documents and annotating PDFs locally on Windows and macOS.
 - 📖🔁 [Roam](https://roamresearch.com/) - A note-taking tool for networked thought.
 - 📕🔒🔁 [Scrinium](https://scrinium-note.com/) - Browser-based Markdown notes with client-side encryption, encrypted device sync, and local full-text search.
