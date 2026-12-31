@@ -293,6 +293,7 @@
 - 📕🍎🤖🔁 [Supernotes](https://supernotes.app) - A multi-platform notes app built around markdown notecards and card nesting with real-time collaborative features.
 - 📕🍎🤖🔁 [Tana](https://tana.inc/) - Supertag-based knowledge tool with powerful structuring and AI-meeting features.
 - 📕🍎🤖🔁 [Taskade](https://www.taskade.com) - A tree-structured note-taking and productivity app with real-time collaboration, AI agents, and multiple views. Available on web, macOS, Windows, iOS, Android, and browser extensions.
+- 📕 [tentus](https://www.tentus.io) - AI notes app for the web that answers questions from your typed and voice notes with a citation to each source note, using search by meaning and by exact word, and says so when your notes do not cover the question. Currently in private beta.
 - 📕🍎🤖🔁 [TheBrain](https://www.thebrain.com/) - Mind mapping and personal knowledge base software application.
 - 📕 [Typehall](https://typehall.com) - Free browser-based note-taking app with local browser storage, Markdown preview, linked notes, and templates. No account required.
 - 📖🍎🔁 [Ulysses](https://ulysses.app/) - Premium writing app for Mac, iPad, and iPhone with Markdown support. Apple platforms only.
