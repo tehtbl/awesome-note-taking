@@ -296,6 +296,7 @@
 - 📕🍎🤖🔁 [TheBrain](https://www.thebrain.com/) - Mind mapping and personal knowledge base software application.
 - 📕 [Typehall](https://typehall.com) - Free browser-based note-taking app with local browser storage, Markdown preview, linked notes, and templates. No account required.
 - 📖🍎🔁 [Ulysses](https://ulysses.app/) - Premium writing app for Mac, iPad, and iPhone with Markdown support. Apple platforms only.
+- 📕 [VidFoil AI](https://vidfoil.app/) - Web app that converts local videos (MP4, MKV, MOV) and YouTube or Bilibili links into structured Markdown notes and timestamped SRT subtitles using AI vision and speech recognition, ready to import into Obsidian or local Markdown vaults. Free tier with no credit card required; optional credit packs and subscriptions.
 - 📕🍎🤖🔁 [Workflowy](https://workflowy.com) - Web-based organizational tool to create todo lists, notes, team projects, and more.
 - ⚠️ [Wridea](http://wridea.com) - Web service to organize and improve ideas and notes by sharing with friends. Website appears dead.
 - 📕 [ZoomMap](https://zoommap.app) - Layered knowledge map with nested cards, canvas links, and citations from imported sources.
