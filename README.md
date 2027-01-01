@@ -238,6 +238,7 @@
 - 📖 [Inkstone](https://inkstone.md) - WYSIWYG Markdown editor for macOS that works directly on plain .md files in any folder, including those written by coding agents.
 - 📕🔁 [JournalCalls](https://journalcalls.com) - Voice journal and note-taking over a phone call. Exports to Markdown and Notion.
 - 📕🍎🤖🔒🔁 [Kerno EPUB Reader](https://readkerno.com) - Ebook reader that runs in the browser and installs on desktop, iOS, and Android, for highlights and notes on EPUB and PDF books, with Markdown/Obsidian export and optional E2EE sync on the paid plan.
+- 📖🍎🔁 [Leafspan](https://moretea-lab.tech/leafspan/) - Native macOS, iOS, and iPadOS Markdown notes app that stores every note as a plain .md file in local folders or iCloud Drive, with live-preview editing, wikilinks, PDF reading, and zero database lock-in.
 - 📕 [Leftline](https://github.com/tomarai85/leftline) - macOS sticky-note app (formerly Flote): Option+Space opens a note, and one click organizes scribbles into a title, key points, and a checklist using on-device AI or Claude.
 - 📕🍎🤖 [LocArk](https://locark.com/) - Local-first personal workspace with free Markdown notes, password records, and Inbox on macOS, Windows, iPhone, iPad, and Android; new workspaces are locally encrypted, and kanban boards and mind maps require Pro.
 - 📕 [Markly](https://markly.io) - Browser extension for Chrome and Edge that saves highlighted text into boards with tags, reminders, and to-dos, each passage with a link back to its source; notes stay on your device and export to Markdown or JSON.
