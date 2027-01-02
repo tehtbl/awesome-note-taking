@@ -68,6 +68,7 @@
 - 📕 [Metis](https://github.com/crueber/metis) - Local-first knowledge workspace with block pages, embedded databases, diagrams, whiteboards, and a self-hosted team server. `MIT` `Go`
 - 📕🤖🔁 [Noteelus](https://github.com/Noteelus/Noteelus) - Offline-first Markdown notes app for macOS, Windows, and Android with live math tables, charts, offline maps, Spaces, whiteboards, and optional Google Drive sync. `AGPL-3.0` `Kotlin Multiplatform/Compose`
 - 📖🤖🔒🔁 [Numen](https://github.com/jiva-studio/numen) - Desktop app for notes and learning with plain Markdown files, linked notes, a graph, and spaced-repetition flashcards; plugins add OCR, speech-to-text, and an AI agent with an MCP server. `AGPL-3.0` `Wails/Go+Vue`
+- 📕🤖🔁 [Pen Notes](https://github.com/DAvide-hue/pen-notes) - Handwritten notebooks for pen tablets and e-ink devices, with editable shapes, PDF annotation and one-tap tidying of crooked writing. `GPL-3.0` `Rust/egui`
 - 📖 [QOwnNotes](https://www.qownnotes.org/) - Open source plain-text file markdown note-taking application with Nextcloud / ownCloud integration. `GPL-2.0` `Qt/C++`
 - 📖 [Red Notebook](https://rednotebook.app/) - Open source desktop journal using plain-text files. `GPL-2.0` `Python/GTK`
 - 📕 [Revu](https://github.com/JuliusBrussee/revu-swift) - Local-first spaced repetition note-taking app for macOS with FSRS scheduling, Anki import, and study guides. `GPL-3.0` `Swift/SwiftUI`
