@@ -53,6 +53,7 @@
 
 - 📖🤖 [Aether Omni](https://github.com/12kareem2323-png/aether-omni) - Local-first Markdown notebook for macOS with inline whiteboards and drawing, plus an Android preview. `MIT` `Swift/SwiftUI`
 - 📕🍎🤖🔁 [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) - Open source alternative to Notion. Supports macOS, Windows, Linux, iOS, and Android. `AGPL-3.0` `Flutter/Dart`
+- 📖 [BloodVault](https://github.com/DevModee/BloodVault) - Native notes app for Windows, macOS, and Linux that opens Obsidian vaults as they are, with backlinks, search, graph, and Canvas. `MIT` `Blood`
 - 📕 [Cherrytree](http://www.giuspen.com/cherrytree) - A hierarchical note-taking app featuring rich text and syntax highlighting. `GPL-3.0` `Qt/C++`
 - 📕🍎🔁 [DailyVox](https://github.com/intrepidkarthi/dailyvox) - Free AI voice diary for iOS with on-device transcription, mood tracking, Digital Twin, and knowledge graph. 100% offline, optional iCloud sync. `MIT` `Swift/SwiftUI`
 - 📕🍎🔁 [Flowie](https://github.com/wesleyel/flowie) - Fast, keyboard-first outliner with backlinks, live mirrors, and native LaTeX math; notes stay local with optional iCloud or self-hosted sync. `GPL-3.0` `Rust/GPUI`
